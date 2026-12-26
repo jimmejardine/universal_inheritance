@@ -98,6 +98,19 @@ This is precisely the failure mode documented in `../05-history/abolitions.md`: 
 
 Ranges derived from ONS receipt data, Resolution Foundation analysis and IFS cohort projections [4][5][9] — the lower ends reflect receipts to date, the upper ends the IFS 1980s-born projections; precise figures *require micro-simulation* on cumulative lifetime receipts, which existing published work does not fully provide.
 
+### The threshold and private sharing
+
+Because the tax falls on receiving and never on giving, the wealthy can lawfully share their excess among people who still have room under their own thresholds. The threshold level decides how large a circle is needed to absorb all of it, and therefore how exposed the endowment fund is ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md) §3–5; modelled, not measured; ranges span two assumptions about concentration at the top):
+
+| Threshold | Circle needed to absorb everything, today | At the mid-2040s peak (wage-indexed) | Per 25-year-old at the peak if sharing reaches the top 20% |
+|---|---|---|---|
+| £250,000 | 42–45% of each generation | The whole population; overflow unavoidable | £78,000–92,000 |
+| **£500,000** | **13–17%** | **40–43%** | **£38,000–54,000** |
+| £750,000 | 6–10% | 20–24% | £1,000–17,000 |
+| £1,000,000 | 4–7% | 12–16% | £0 |
+
+A lower threshold makes the fund's income more certain; a higher one makes it easier for a narrow circle to keep everything out of the fund. This is a second axis on which to weigh the variants above, alongside the reach into ordinary family homes.
+
 ## 7. Distributional framing
 
 The per-recipient design has a deliberate incentive. Under a £500k threshold:

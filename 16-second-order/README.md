@@ -44,7 +44,7 @@ Three disciplines applied throughout:
 | Aggregate capital stock | Small change, sign uncertain | Low | Ambiguous | [macro.md](macro.md) |
 | Entrepreneurship rate | Disputed sign | Low | Ambiguous | [macro.md](macro.md) |
 | Fiscal room to cut other taxes | Up only if receipts exceed endowment cost | Low | Ambiguous — no surplus on central assumptions | [macro.md](macro.md) |
-| Mass dispersal by the largest fortunes (£500k each to hundreds or thousands) | Up, size unknown | Low | Structural success, fiscal loss, patronage risk | [mass-dispersal.md](mass-dispersal.md) |
+| Private sharing within the wealthy's own circle (£500k each) | Up, reach unknown | Low | Caps the top; empties the fund if it reaches the top fifth of each generation | [mass-dispersal.md](mass-dispersal.md) |
 
 ## The three headline judgements
 
@@ -64,7 +64,7 @@ Three disciplines applied throughout:
 - [dynasties-and-power.md](dynasties-and-power.md) — firm succession, media ownership, the donor class, and where new elites form
 - [corporations.md](corporations.md) — the immortal-owner problem: why corporate form shelters nothing, the steady-state equity split, and the guild scenario
 - [foreign-ownership.md](foreign-ownership.md) — does the tax sell the country to foreigners? The situs symmetry, the lifetime-gift attack, the immortal-foreign-holder gap, the companion-instrument shelf, and how foreign investment still arrives
-- [mass-dispersal.md](mass-dispersal.md) — the very rich giving £500k to everyone they know: capacity, used-up allowances, the cost to the fund, patronage, and why round-tripping fails
+- [mass-dispersal.md](mass-dispersal.md) — the wealthy sharing £500k each among their own circle: how big the circle must be, what overflows to the fund, the threshold as the lever, patronage, and why round-tripping fails
 - [macro.md](macro.md) — capital stock, r vs g, entrepreneurship, labour supply, and the modelling agenda
 
 ## Cross-references

@@ -24,6 +24,17 @@ The short answer, before the working. All figures are illustrative, UK, today's 
 
 The mid-2040s cohort is taken as 15–20% smaller than today's 890,000, following §1 (unverified, a §5 input). Because the endowment is wage-indexed, the £50,000 target is itself higher in today's prices by then: about £60,000 if real wages grow 1% a year (illustrative).
 
+**If the wealthy share within their own circle.** The table above uses the scenario shares in §2.3, in which 15–40% of above-threshold money is dispersed. If instead those above the threshold routinely pass their excess to the next people down who still have room, the fund receives only what that circle cannot absorb ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)):
+
+| Private sharing reaches the top… | At launch | Mid-2040s peak | Long run |
+|---|---|---|---|
+| 10% of each generation | £3,000–11,000 | £46,000–68,000 | £4,000–42,000 |
+| 20% | £0 | £38,000–54,000 | £0–22,000 |
+| 30% | £0 | £22,000–33,000 | £0 |
+| 50% | £0 | £0 | £0 |
+
+Absorbing everything would take a circle of about 11–21% of each generation today and 40–57% at the peak. A launch-period buffer of unused allowances among older adults can delay any overflow by years. On this behaviour a fixed amount cannot be promised at launch or in the long run.
+
 **Two things the annual crossover hides.** First, reaching annual balance is not the same as repaying the bridge. On the central case mature receipts are "roughly at par" with cost (§3), which leaves little or nothing to retire a peak borrowing of £75–125bn (§4); only the optimistic case repays it. Second, the crossover is reached at the top of a one-off demographic and pre-scheme wealth peak. §7 sets out what follows it and costs three alternative rules for setting the amount.
 
 ## Key findings
@@ -84,6 +95,8 @@ Each above-threshold pound ends in exactly one place. The three scenarios (all i
 
 Two horizon adjustments, applied in §3: **at launch**, forestalling (pre-commencement transfers) and empty lifetime ledgers depress retention below these steady-state shares; **at maturity**, filled ledgers (each recipient's £500k headroom is consumed once per lifetime, so dispersal gets progressively less effective), the expired forestalling shadow, and deferral-interest income raise central retention by roughly +10 percentage points.
 
+**Under circle-sharing the dispersal share is an output, not an assumption.** The 15/25/40% dispersal rows above are judgement. If the wealthy share among their own circle as a matter of course, dispersal is limited only by how much unused allowance that circle holds, and can approach 100% of the above-threshold flow when the circle is the top fifth of each generation or wider ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md) §4).
+
 Note the asymmetry stressed in [revenue-model.md](revenue-model.md) §4: dispersal, charity, and consumption convert forgone revenue into policy-consistent outcomes; only the avoidance/flight residual is a genuine loss, and it is the channel attacked structurally rather than assumed away.
 
 **The avoidance/flight residual is now tiered, not flat.** The undifferentiated 5–12% above conceals a composition claim that [`../08-capital-flight/confiscatory-stakes.md`](../08-capital-flight/confiscatory-stakes.md) §3 makes explicit: for the billionaire and £100m tiers, literature elasticities are rejected and the planning assumption is that most families *attempt* structured escape, with 30/50/70% full-completion scenarios; for the £500k–£10m mass of the base — most of the gross — flight is structurally unavailable and a 3–5%-of-gross avoidance residual applies. Tiered sensitivity (illustrative, from that file): 30% top-tier completion leaves this table's central case unchanged; 50% trims mature net receipts by ~£3–6bn/yr; 70% trims them by ~£5–9bn/yr, moving the mature verdict from "roughly at par" to "persistent gap of ~£5–15bn/yr against the mid-cost line". The flat 5–12% row above corresponds roughly to the 30–50% completion band and is retained as the planning range; the tier decomposition itself is a §5 micro-simulation output.
@@ -139,7 +152,7 @@ This is the single named research task that every quantitative flag in the repo 
 - **The gift base may be understated.** The RF £6bn figure is adopted; the IFS ~20%-of-flow estimate would raise the base ~£14bn/yr [7].
 - **The 2040s cost line is doubly uncertain**: smaller cohorts cut it, wage indexation raises it, and residence-eligibility rules move it by ±£10bn/yr today.
 - **The second generation is unmodelled.** Every scenario above runs on pre-scheme wealth; §7 bounds the long-run base by judgement only.
-- **Top-tier mass dispersal is not in the scenario shares.** A fortune spread at £500k per head across hundreds or thousands of recipients sends nothing to the fund; the effect and the partial offset from used-up allowances are in [`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md).
+- **How far private sharing travels is the new load-bearing unknown.** If it reaches the top fifth of each generation the fund receives nothing at launch or in the long run; if it stops at the top tenth, most receipts survive. Whether people give only to the next generation or also to peers decides how long the launch buffer delays overflow. Neither is measured anywhere ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)).
 - **All scenario compositions are illustrative pending §5.** They are constrained to sum to 100% and calibrated to be consistent with the per-channel evidence cited, but they are planning numbers, not forecasts.
 
 ## 7. Long-run sustainability: after the first generation
@@ -186,6 +199,8 @@ A stylised receipts path is used to compare them: flat at the launch level for f
 | Main weakness | Depends on money the tax may never raise | People born in different years receive very different amounts, and the amount falls after the peak | The amount must be chosen before the long-run base is known; set too high, it becomes option (i) |
 
 Both rule-based options have working precedents. Alaska's Permanent Fund paid dividends for decades by statutory formula (half of 21% of the fund's net income over the preceding five years), and since 2018 draws a set percentage of the fund's five-year average market value [14]. Norway limits spending to the fund's expected real return, estimated at 3% [13].
+
+**Under circle-sharing.** The same three rules, if private sharing reaches the top 20% of each generation ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md) §4): (i) a fixed £50,000 is unfunded at launch and in the long run and roughly covered only at the peak (£38,000–54,000), so it is permanently co-funded outside that window; (ii) the dividend rule pays nothing at launch, £38,000–54,000 at the peak, and £0–22,000 afterwards, and cannot become insolvent; (iii) a level amount would be funded entirely from the peak years and has not been simulated on this behaviour; it cannot exceed the dividend rule's average, and it falls back to the long-run figure once the peak reserve is spent. If sharing stops at the top 10%, the figures are close to the central columns above. The threshold level changes all of this: see [thresholds.md](thresholds.md) §6.
 
 **What this means for the headline.** On the repository's own central numbers, £50,000 is the amount the tax can pay at the top of a one-generation peak. It is not shown to be payable at launch without borrowing, and it is not shown to be payable after the peak. The headline amount is left unchanged across the repository pending the author's choice between these rules; this section is the basis for that choice.
 
