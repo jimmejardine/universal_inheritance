@@ -28,7 +28,7 @@
 | [revenue-model.md](revenue-model.md) | The fiscal arithmetic made honest — gross base, behavioural attrition with sensitivities, endowment cost, the early-years funding gap, and which number actually matters |
 | [arithmetic.md](arithmetic.md) | The balance sheet — verified flow anchors, the gross-to-net waterfall as destination shares, the scenario-by-horizon funding verdict against the endowment cost, the National Endowment Fund balance-sheet view, and the consolidated micro-simulation spec. **The single owner of the scheme's quantitative ranges** |
 | [tax-interactions.md](tax-interactions.md) | Meshing with the existing system — CGT at death, inherited pensions, the income-tax boundary, benefits cliff edges, stamp duty, superseded trust regimes, and the tax-cut dividend |
-| [endowment-delivery.md](endowment-delivery.md) | Operations of paying 700k people a year — default investment wrapper, scam and predation defences, eligibility and migration edge cases, commencement taper, delivery precedents |
+| [endowment-delivery.md](endowment-delivery.md) | Operations of paying 700k–890k people a year — default investment wrapper, scam and predation defences, eligibility and migration edge cases, commencement taper, delivery precedents |
 | [constitutional-design.md](constitutional-design.md) | Entrenchment against post-passage sabotage — statutory indexation, the National Endowment Fund and its guardians, transparency reporting, legal locks where available, the UK political ratchet |
 
 ## How the pieces work together
@@ -48,7 +48,7 @@ The ten files describe one policy, not ten. The logic chain:
 ## What this proposal is not
 
 - **Not a "death tax."** The tax falls on the recipient, not the estate. Nothing is taken from the deceased.
-- **Not confiscation of ordinary inheritance.** 90%+ of current recipients would be entirely unaffected at the baseline threshold; those who are affected are by construction receiving sums several times the median lifetime earning capacity.
+- **Not confiscation of ordinary inheritance.** Roughly 90% of recipients would be entirely unaffected at the baseline threshold; those who are affected are by construction receiving sums several times the median lifetime earning capacity.
 - **Not state revenue-grabbing.** Proceeds are hypothecated to the universal endowment; general revenue receives only the surplus once every 25-year-old has been paid.
 - **Not unprecedented.** Every element has a historical analogue: [Ireland's Capital Acquisitions Tax](https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx) is recipient-based; the [Mirrlees Review](https://ifs.org.uk/mirrlees-review) proposed a lifetime-receipts tax; Paine, Atkinson, Ackerman–Alstott, and Piketty all paired a transfer tax with a universal grant.
 

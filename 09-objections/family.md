@@ -31,7 +31,7 @@ Rules of engagement: concede, one-liner, full answer. Master table in [README.md
 - The threshold is per *recipient*, cumulative over their lifetime ([`../02-proposal/thresholds.md`](../02-proposal/thresholds.md)): two children can jointly receive £1m of parental housing wealth at 0%.
 - Add bequests to their partners or to grandchildren and a family can pass £2m or more before any tax applies — four recipients at £500k each, matching the worked examples in [`../02-proposal/thresholds.md`](../02-proposal/thresholds.md).
 - The average UK house price is far below £500,000 — England averaged £293,000 in late 2025 — and even London's average home (£551,000) fits comfortably inside two children's allowances [3].
-- On the design's own estimate, 90%+ of recipients are entirely unaffected ([`../02-proposal/README.md`](../02-proposal/README.md)).
+- On the design's own estimate, roughly 90% of recipients are entirely unaffected ([`../02-proposal/README.md`](../02-proposal/README.md)).
 - The Swedish failure mode — nominal thresholds silently overtaken by house-price booms — is specifically engineered out by indexing the threshold to the *maximum* of wage growth and median house-price growth ([`../05-history/abolitions.md`](../05-history/abolitions.md)).
 
 Whoever this tax is for, it is not the owner of a three-bed semi.
@@ -72,7 +72,7 @@ Whoever this tax is for, it is not the owner of a three-bed semi.
 
 **Concede first.** The timing is inherently painful: any tax connected to a death arrives at the worst moment of a family's life, and "death tax" rhetoric works because it points at something real.
 
-**One-line answer.** For the grieving majority nothing happens at all — over 90% of recipients owe nothing and most will never file — and for the minority above the threshold, deferral rules mean no one is forced to sell anything, or even think about the bill, in the months of mourning.
+**One-line answer.** For the grieving majority nothing happens at all — roughly 90% of recipients owe nothing and most will never file — and for the minority above the threshold, deferral rules mean no one is forced to sell anything, or even think about the bill, in the months of mourning.
 
 **Full answer.**
 

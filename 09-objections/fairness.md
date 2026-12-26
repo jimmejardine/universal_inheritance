@@ -30,7 +30,7 @@ Rules of engagement: concede, one-liner, full answer. Master table in [README.md
 - **Neither earner's life is altered.** Both were taxed identically in life; both consumed or saved freely; both died having disposed of their own money on their own terms. The tax changes nothing for either of them.
 - **The difference arises one generation on, and there the intuition flips:** why should the saver's child receive millions untaxed while the spender's child gets nothing, when the children's own prudence is identical (namely, unknown)?
 - **The spender did not escape tax anyway** — consumption bears VAT and excise as it happens.
-- **The prudent family below the threshold — on IFS receipts data, comfortably over 90% of recipients ([`../02-proposal/thresholds.md`](../02-proposal/thresholds.md)) — passes everything intact.**
+- **The prudent family below the threshold — on IFS projections, roughly 90% of recipients ([`../02-proposal/thresholds.md`](../02-proposal/thresholds.md)) — passes everything intact.**
 - If the objection is that a 100% marginal rate encourages late-life spending, that behavioural response is examined — and partly welcomed — in [spend-it-all.md](spend-it-all.md).
 
 **Deep treatment:** [`../03-case-for/heirs-burden.md`](../03-case-for/heirs-burden.md) · [`../16-second-order/savings-consumption.md`](../16-second-order/savings-consumption.md)

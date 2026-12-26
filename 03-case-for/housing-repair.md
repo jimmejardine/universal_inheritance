@@ -6,7 +6,7 @@
 
 ## Key findings
 
-- The problem is a deposit problem. UK house prices rose from ~4× average earnings in 1997 to ~8× by 2022 (9×+ in London); the median UK first-time buyer is now 34, the US median first-time buyer 38 — an all-time high [1][2][3].
+- The problem is a deposit problem. UK house prices rose from ~4× average earnings in 1997 to ~8× by 2022 (9×+ in London); the median UK first-time buyer is now 34, the US median first-time buyer 40 — an all-time high [1][2][3].
 - Ownership is already substantially inherited: Legal & General's "Bank of Mum and Dad" research finds family assistance involved in roughly half of purchases by under-35s — lending volumes that would rank it among the top ten UK mortgage lenders in some years [4]. The endowment does not introduce family capital into housing; it universalises access to what is currently a hereditary channel.
 - Pure demand-side subsidies fail predictably: Carozzi, Hilber & Yu find Help to Buy raised new-build prices with no detectable construction effect in supply-constrained Greater London, and raised construction only near the elastic English/Welsh border [5]. Any deposit policy must answer this finding, and most cannot.
 - The pair's supply offset (the argument of this file): above-threshold estates are sold into the market rather than transmitted intact; downsizing advances; buy-to-let and second homes receive no deferral at death ([`../02-proposal/carveouts.md`](../02-proposal/carveouts.md) §3) and so reach the market each generation; and shelter-driven demand for land and property unwinds ([`../16-second-order/asset-prices.md`](../16-second-order/asset-prices.md) §§2–4) [6][7].

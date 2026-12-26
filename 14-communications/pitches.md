@@ -24,7 +24,7 @@ About 90% of people who inherit something wouldn't be touched by this at all. An
 
 Let me ask you something first: what do you think actually decides whether a kid gets ahead these days — how hard they work, or who their parents are?
 
-Because right now we're in the middle of the biggest handover of wealth in history — something like $124 trillion in America alone by 2048, and $105 trillion of that goes to heirs. 2023 was actually the first year on record where new billionaires got richer from inheriting money than from building anything. And back in 1991 the typical first-time buyer was 28; now she's 38. Call that whatever you want, but it isn't really merit winning out — it's inheritance, just with extra steps.
+Because right now we're in the middle of the biggest handover of wealth in history — something like $124 trillion in America alone by 2048, and $105 trillion of that goes to heirs. 2023 was actually the first year on record where new billionaires got richer from inheriting money than from building anything. And back in 1991 the typical first-time buyer was 28; now she's 40. Call that whatever you want, but it isn't really merit winning out — it's inheritance, just with extra steps.
 
 So here's the idea. Every child can receive up to £500,000 from their parents, completely tax-free — and going by the IFS numbers, that means roughly 90% of people who inherit anything wouldn't be affected at all, and for most families who currently pay inheritance tax, this would actually be a cut. On top of that, every citizen gets £50,000 at 25, regardless of what their parents have. It's paid for by taxing, at 100%, only the amount any one person receives above that half-million mark — the part that's big enough to start a dynasty.
 

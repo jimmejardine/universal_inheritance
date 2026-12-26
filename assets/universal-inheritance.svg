@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1380" width="1200" height="1380" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Universal Inheritance in one picture</title>
+  <desc id="d">Everything one person receives in gifts and inheritance over a lifetime is added up. The first £500,000 is theirs tax-free. Everything above £500,000 is taxed at 100% and goes into a National Endowment Fund, which pays £50,000 to every citizen at 25. Example: today Amy inherits £2 million and Ben inherits nothing; with universal inheritance Amy has £550,000 and Ben has £50,000.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
+    </marker>
+    <g id="person" fill="#00b894">
+      <circle cx="0" cy="9" r="9"/>
+      <path d="M-13 54 V34 a13 13 0 0 1 26 0 V54 z"/>
+    </g>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="1379" rx="24" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- Header -->
+  <text x="80" y="112" font-size="56" font-weight="700" fill="#191919">Universal Inheritance</text>
+  <text x="80" y="162" font-size="27" fill="#191919">£50,000 for everyone at 25. Up to £500,000 from your family, tax-free.</text>
+  <line x1="80" y1="200" x2="1120" y2="200" stroke="#e7e7e7" stroke-width="2"/>
+
+  <!-- Panel A: the deal as a flow -->
+  <text x="80" y="248" font-size="15" font-weight="700" letter-spacing="1.5" fill="#666666">HOW IT WORKS</text>
+  <text x="80" y="284" font-size="20" fill="#191919">Add up everything one person receives in gifts and inheritance over a lifetime.</text>
+
+  <text x="80" y="332" font-size="18" font-weight="700" fill="#191919">First £500,000</text>
+  <text x="342" y="332" font-size="18" font-weight="700" fill="#191919">Everything above £500,000</text>
+  <rect x="80" y="345" width="260" height="56" rx="4" fill="#257de0"/>
+  <rect x="342" y="345" width="778" height="56" rx="4" fill="#f47230"/>
+  <text x="210" y="380" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">yours, tax-free</text>
+
+  <line x1="731" y1="405" x2="731" y2="448" stroke="#666666" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="750" y="433" font-size="16" fill="#666666">taxed at 100% when received</text>
+
+  <rect x="561" y="458" width="340" height="64" rx="10" fill="#f4f6f8" stroke="#c2c2c2"/>
+  <text x="731" y="497" font-size="20" font-weight="700" fill="#191919" text-anchor="middle">National Endowment Fund</text>
+
+  <line x1="731" y1="526" x2="731" y2="569" stroke="#666666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <use xlink:href="#person" href="#person" x="395" y="586"/>
+    <use xlink:href="#person" href="#person" x="451" y="586"/>
+    <use xlink:href="#person" href="#person" x="507" y="586"/>
+    <use xlink:href="#person" href="#person" x="563" y="586"/>
+    <use xlink:href="#person" href="#person" x="619" y="586"/>
+    <use xlink:href="#person" href="#person" x="675" y="586"/>
+    <use xlink:href="#person" href="#person" x="731" y="586"/>
+    <use xlink:href="#person" href="#person" x="787" y="586"/>
+    <use xlink:href="#person" href="#person" x="843" y="586"/>
+    <use xlink:href="#person" href="#person" x="899" y="586"/>
+    <use xlink:href="#person" href="#person" x="955" y="586"/>
+    <use xlink:href="#person" href="#person" x="1011" y="586"/>
+    <use xlink:href="#person" href="#person" x="1067" y="586"/>
+  </g>
+  <text x="731" y="682" font-size="24" font-weight="700" fill="#191919" text-anchor="middle">£50,000 for every citizen at 25</text>
+  <text x="731" y="710" font-size="16" fill="#666666" text-anchor="middle">up to around 890,000 people a year in the UK</text>
+
+  <text x="80" y="480" font-size="17" font-weight="700" fill="#191919">Never taxed</text>
+  <text font-size="16" fill="#191919">
+    <tspan x="80" y="510">Anything you earn, own or spend</tspan>
+    <tspan x="80" y="532">while you are alive</tspan>
+    <tspan x="80" y="566">Anything left to a spouse</tspan>
+    <tspan x="80" y="600">Gifts to charity</tspan>
+  </text>
+
+  <line x1="80" y1="745" x2="1120" y2="745" stroke="#e7e7e7" stroke-width="2"/>
+
+  <!-- Panel B: Amy and Ben -->
+  <text x="80" y="793" font-size="15" font-weight="700" letter-spacing="1.5" fill="#666666">THE DIFFERENCE IT MAKES</text>
+  <text x="80" y="829" font-size="20" fill="#191919">Amy and Ben: same city, same talent, same effort. Amy's grandmother leaves her £2 million.</text>
+
+  <text x="80" y="876" font-size="18" font-weight="700" fill="#191919">Today</text>
+  <text x="640" y="876" font-size="18" font-weight="700" fill="#191919">With universal inheritance</text>
+
+  <!-- Today -->
+  <text x="80" y="908" font-size="16" fill="#666666">Amy</text>
+  <rect x="80" y="917" width="100" height="30" rx="4" fill="#257de0"/>
+  <rect x="182" y="917" width="298" height="30" rx="4" fill="#f47230"/>
+  <text x="492" y="938" font-size="17" font-weight="700" fill="#191919">£2,000,000</text>
+
+  <text x="80" y="978" font-size="16" fill="#666666">Ben</text>
+  <line x1="81" y1="987" x2="81" y2="1017" stroke="#c2c2c2" stroke-width="2"/>
+  <text x="92" y="1008" font-size="17" font-weight="700" fill="#191919">£0</text>
+
+  <!-- With universal inheritance -->
+  <text x="640" y="908" font-size="16" fill="#666666">Amy</text>
+  <rect x="640" y="917" width="100" height="30" rx="4" fill="#257de0"/>
+  <rect x="742" y="917" width="10" height="30" rx="3" fill="#00b894"/>
+  <text x="764" y="938" font-size="17" font-weight="700" fill="#191919">£550,000</text>
+
+  <text x="640" y="978" font-size="16" fill="#666666">Ben</text>
+  <rect x="640" y="987" width="10" height="30" rx="3" fill="#00b894"/>
+  <text x="662" y="1008" font-size="17" font-weight="700" fill="#191919">£50,000</text>
+
+  <text x="80" y="1052" font-size="16" fill="#191919">The other £1.5 million of Amy's windfall helps fund the £50,000 start for everyone, Ben and Amy included.</text>
+
+  <rect x="80" y="1074" width="14" height="14" rx="3" fill="#257de0"/>
+  <text x="102" y="1087" font-size="15" fill="#666666">From family, tax-free</text>
+  <rect x="290" y="1074" width="14" height="14" rx="3" fill="#f47230"/>
+  <text x="312" y="1087" font-size="15" fill="#666666">Above £500,000 per person</text>
+  <rect x="540" y="1074" width="14" height="14" rx="3" fill="#00b894"/>
+  <text x="562" y="1087" font-size="15" fill="#666666">Universal inheritance, £50,000 at 25</text>
+
+  <line x1="80" y1="1118" x2="1120" y2="1118" stroke="#e7e7e7" stroke-width="2"/>
+
+  <!-- Stat strip -->
+  <rect x="80" y="1142" width="333" height="124" rx="12" fill="#f4f6f8"/>
+  <text x="104" y="1194" font-size="38" font-weight="700" fill="#191919">About 90%</text>
+  <text font-size="15" fill="#666666"><tspan x="104" y="1222">of heirs would keep everything</tspan><tspan x="104" y="1242">they inherit (IFS projections)</tspan></text>
+
+  <rect x="433" y="1142" width="334" height="124" rx="12" fill="#f4f6f8"/>
+  <text x="457" y="1194" font-size="38" font-weight="700" fill="#191919">4.62%</text>
+  <text font-size="15" fill="#666666"><tspan x="457" y="1222">of UK deaths pay inheritance tax</tspan><tspan x="457" y="1242">today (HMRC, 2022–23)</tspan></text>
+
+  <rect x="787" y="1142" width="333" height="124" rx="12" fill="#f4f6f8"/>
+  <text x="811" y="1194" font-size="38" font-weight="700" fill="#191919">1797</text>
+  <text font-size="15" fill="#666666"><tspan x="811" y="1222">Thomas Paine first proposed pairing</tspan><tspan x="811" y="1242">an inheritance tax with a grant for all</tspan></text>
+
+  <!-- Footnote -->
+  <text font-size="14" fill="#666666">
+    <tspan x="80" y="1302">UK figures; each country sets its own from local house prices and earnings. Amy and Ben are an illustration.</tspan>
+    <tspan x="80" y="1323">Funding: the tax is projected to cover the £50,000 once it matures; for the first 15–20 years the gap is bridged by borrowing</tspan>
+    <tspan x="80" y="1344">against future receipts. Projections are illustrative. Sources: IFS (2021), HMRC, ONS. Details in 02-proposal/.</tspan>
+  </text>
+</svg>

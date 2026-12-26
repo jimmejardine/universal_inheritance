@@ -1,12 +1,28 @@
-# Universal Inheritance: The most capitalist policy never tried.  A Research Project.
+# Universal Inheritance
 
-## TLDR;
+*The most capitalist policy never tried. A research project.*
+
+**Universal inheritance gives every citizen £50,000 at 25, and lets every child still receive up to £500,000 from their family tax-free. It is funded by a 100% tax on whatever any one person receives above that £500,000 lifetime line.**
+
+<p align="center">
+  <img src="assets/universal-inheritance.svg" alt="Universal Inheritance in one picture. Everything one person receives in gifts and inheritance over a lifetime is added up: the first £500,000 is theirs tax-free; everything above is taxed at 100% into a National Endowment Fund that pays £50,000 to every citizen at 25. Example: today Amy inherits £2 million and Ben nothing; with universal inheritance Amy has £550,000 and Ben £50,000." width="820">
+</p>
+
+- **You keep** everything you earn, own or spend while you are alive, and each of your children can receive £500,000 from you untouched. Roughly 90% of heirs would lose nothing.
+- **Everyone gets** £50,000 at 25, whatever their parents have.
+- **Who pays:** only the windfall above £500,000 per recipient, the part that would otherwise found a dynasty.
+
+The tax is projected to cover the endowment once it matures; the first 15–20 years are bridged ([the arithmetic](02-proposal/arithmetic.md)). Figures are the UK calibration; the US ($750,000 / $60,000) and Dutch (€700,000 / €50,000) versions are in [thresholds](02-proposal/thresholds.md).
+
+**Read next:** the [2-minute pitch](14-communications/pitches.md#2-the-2-minute-elevator-pitch) · the [executive summary](00-executive-summary.md) · the [case against](04-case-against/)
+
+## The case in five minutes
 
 **The offer.** Every one of your children can receive up to **£500,000 from you, entirely tax-free** — on IFS figures, roughly 90% of heirs would receive everything they inherit untouched. And every citizen, whatever their parents have, receives a **£50,000 endowment at 25**: a universal inheritance, guaranteed.
 
-**How it is paid for.** A 100% tax on whatever a person *receives* above that £500,000 lifetime threshold. Nothing is taken from the dead; nobody's life's work is touched while they live; the tax falls only on the windfall an heir did nothing to earn, above a threshold most will never reach. Only the excess that would otherwise found a dynasty funds everyone else's start. [The full specification →](02-proposal/)
+**How it is paid for.** A 100% tax on whatever a person *receives* above that £500,000 lifetime threshold. Nothing is taken from the dead; nobody's life's work is touched while they live; the tax falls only on the windfall an heir did nothing to earn, above a threshold most will never reach. Only the excess that would otherwise found a dynasty funds everyone else's start — in full once the tax matures, with the first 15–20 years bridged ([the arithmetic](02-proposal/arithmetic.md)). [The full specification →](02-proposal/)
 
-**Why now.** The largest wealth transfer in history — $124 trillion in the US alone through 2048, some $105 trillion of it going to heirs — is underway, and 2023 was the first year on record in which new billionaires acquired more wealth by inheritance than by entrepreneurship. The median American first-time homebuyer was 28 in 1991; she is 38 now. When the return on owning assets outruns the growth of wages, effort stops being the way up — and every ailment we file under "late-stage capitalism" (immobility, unaffordable housing, political capture, the quiet fatalism of the young) traces back to the same root: capital compounding across generations, largely untaxed at the moment of transfer. [The diagnosis →](01-problem/)
+**Why now.** The largest wealth transfer in history — $124 trillion in the US alone through 2048, some $105 trillion of it going to heirs — is underway, and 2023 was the first year on record in which new billionaires acquired more wealth by inheritance than by entrepreneurship. The median American first-time homebuyer was 28 in 1991; she is 40 now. When the return on owning assets outruns the growth of wages, effort stops being the way up — and every ailment we file under "late-stage capitalism" (immobility, unaffordable housing, political capture, the quiet fatalism of the young) traces back to the same root: capital compounding across generations, largely untaxed at the moment of transfer. [The diagnosis →](01-problem/)
 
 **This is a pro-capitalist project.** Markets, prices, profits, competition, the founder's right to everything they build — all untouched. What goes is the one transaction capitalism itself would never approve: the transfer of vast capital with no price, no competition, and no contribution test, to allocators chosen by birth. Like antitrust, this is a defence of the game against those who would end it. [Why capitalists should want this →](00-capitalism/)
 
@@ -16,10 +32,10 @@ Some things a fly-by sceptic probably doesn't know:
 - **Inheritance tax is the most hated tax in every country polled — and the most persuadable.** Opposition rests on people wildly overestimating who pays (only 4.62% of UK deaths triggered any inheritance tax in 2022–23). In the landmark experiment, simply telling people how few estates pay *more than doubled* support for the tax — the largest persuasion effect measured for any tax. [What the polling actually says →](06-palatability/polling.md)
 - **"The rich will just leave" is weaker than it sounds.** The wealthy are embedded elites — late-career, married, business-anchored. Even the single most inconvenient study, which found 35% of billionaires left US states with an estate tax, concluded the tax *still raised more revenue than the migration lost* for the vast majority of states. [The capital-flight evidence →](08-capital-flight/)
 - **Wealth is roughly twice as heritable as income**, in every country with the data — which is why income-focused mobility policy keeps under-shooting. [Mobility →](01-problem/mobility.md)
-- **The endowment is the tax's bodyguard.** Hundreds of thousands of new 25-year-old stakeholders every year make repeal politically prohibitive — the design answer to the fate of every inheritance tax that came before. [Entrenchment →](02-proposal/constitutional-design.md)
-- **We steelman the case against ourselves.** The five strongest objections — family business, capital flight, the bequest motive, liberty, state failure — are given their best form, and where a residual survives, we say so. [The case against →](04-case-against/)
+- **The endowment is the tax's bodyguard.** Up to around 890,000 new 25-year-old stakeholders every year in the UK make repeal politically prohibitive — the design answer to the fate of every inheritance tax that came before. [Entrenchment →](02-proposal/constitutional-design.md)
+- **We steelman the case against ourselves.** The six strongest objections — family business, capital flight, the bequest motive, liberty, state failure, model risk — are given their best form, and where a residual survives, we say so. [The case against →](04-case-against/)
 
-**Lead with the universal inheritance. The 100% rate is how it is paid for.** That ordering — a generous family inheritance below the line, a universal one above it — is the whole political design, and this repository builds the evidence-based case for it: diagnosis, full mechanism, honest objections, and the strategy for making it mainstream. Quantitative claims have been checked against primary sources and cited; the handful that could not be confirmed are marked "(unverified)" in the linked files rather than asserted.
+**Lead with the universal inheritance. The 100% rate is how it is paid for, in full once the tax matures.** That ordering — a generous family inheritance below the line, a universal one above it — is the whole political design, and this repository builds the evidence-based case for it: diagnosis, full mechanism, honest objections, and the strategy for making it mainstream. Quantitative claims have been checked against primary sources and cited; the handful that could not be confirmed are marked "(unverified)" in the linked files rather than asserted.
 
 **Start with the [executive summary](00-executive-summary.md), or dive in below.**
 
@@ -37,14 +53,14 @@ The premise comes first, then sixteen sections answer four questions in order: *
 
 | Path | Purpose |
 |---|---|
-| [01-problem/](01-problem/) | Eleven chapters: wealth concentration, mobility, housing, political capture, meritocratic legitimacy, the rentier economy, the coming great wealth transfer, declining dynamism, elite overproduction, asset-price feedback, and social fatalism — one root cause |
+| [01-problem/](01-problem/) | Twelve chapters: wealth concentration, mobility, housing, political capture, meritocratic legitimacy, the rentier economy, the coming great wealth transfer, declining dynamism, elite overproduction, asset-price feedback, social fatalism, and wealth and democratic stability — one root cause |
 | [05-history/](05-history/) | The idea's lineage (Paine, Mill, Carnegie, Roosevelt, Piketty) and the rise, hollowing, and abolition of real inheritance taxes — the failure pattern the proposal is engineered against |
 
 ### 2. What we propose — the design
 
 | Path | Purpose |
 |---|---|
-| [02-proposal/](02-proposal/) | The full specification: recipient-based lifetime-cumulative mechanism, £500k/£750k thresholds, the £50k endowment at 25, carve-outs, anti-avoidance, revenue model, tax interactions, delivery, and entrenchment |
+| [02-proposal/](02-proposal/) | The full specification: recipient-based lifetime-cumulative mechanism, £500k / $750k thresholds, the £50k endowment at 25, carve-outs, anti-avoidance, revenue model, tax interactions, delivery, and entrenchment |
 | [07-implementation/](07-implementation/) | Every concrete difficulty with a designed answer: valuation, the receipt/parental-support boundary, schooling, nepo jobs, gifts, trusts, crypto, administration, enforcement, hard cases |
 | [15-transition/](15-transition/) | Getting from today's law to the full scheme: sequencing ladder, anti-forestalling, grandfathering, pilots, UK/US legislative mechanics, the revenue bridge |
 
@@ -52,8 +68,8 @@ The premise comes first, then sixteen sections answer four questions in order: *
 
 | Path | Purpose |
 |---|---|
-| [03-case-for/](03-case-for/) | Eleven chapters for: ethics, economic efficiency, meritocracy, r > g, the heir's own interest (received *and* merely expected), optimal-tax theory, democratic renewal, the equal start, precedents of success, and why this beats a wealth tax |
-| [04-case-against/](04-case-against/) | The five strongest objections **steelmanned** — family business, capital flight, bequest motive, liberty, state failure — with honest residuals left standing |
+| [03-case-for/](03-case-for/) | Twelve chapters for: ethics, economic efficiency, meritocracy, r > g, the heir's own interest (received *and* merely expected), optimal-tax theory, democratic renewal, the equal start, precedents of success, and why this beats a wealth tax |
+| [04-case-against/](04-case-against/) | The six strongest objections **steelmanned** — family business, capital flight, bequest motive, liberty, state failure, model risk — with honest residuals left standing |
 | [08-capital-flight/](08-capital-flight/) | The biggest objection given its own deep treatment: migration evidence, exit options, anchors, exit-tax design, retention, international coordination |
 | [16-second-order/](16-second-order/) | Honest futures analysis of life after adoption: philanthropy surge, asset prices, heirs' work, endowment outcomes, family culture, macro effects — welcome and unwelcome |
 
@@ -90,4 +106,4 @@ Several themes deliberately span sections; each has one owner per aspect:
 
 ## Status
 
-**Third pass — verified.** Full structure with content across all sixteen sections. A primary-source verification pass (July 2026) checked every flagged quantitative claim against original studies, official statistics, and primary texts: most were confirmed and are now cited inline with numbered sources; a substantial minority were corrected to what the sources actually support (including several claims that had been too favourable to the proposal); the few that could not be confirmed are marked "(unverified)" rather than asserted. Deliberate residuals remain: "Still to verify" research checklists, items awaiting the project's own distributional/compliance modelling, and claims testable only once a live campaign exists.
+**Verified third pass, plus later additions (as of 26 December 2026).** Full structure with content across all sixteen sections plus the premise. Chapters added since the verification pass (spousal deferral, buy-borrow-die, wealth and democratic stability, billionaire wealth composition, flight at confiscatory stakes) carry their own inline sources but have not had a separate verification pass. The primary-source verification pass (July 2026) checked every flagged quantitative claim against original studies, official statistics, and primary texts: most were confirmed and are now cited inline with numbered sources; a substantial minority were corrected to what the sources actually support (including several claims that had been too favourable to the proposal); the few that could not be confirmed are marked "(unverified)" rather than asserted. Deliberate residuals remain: "Still to verify" research checklists, items awaiting the project's own distributional/compliance modelling, and claims testable only once a live campaign exists.

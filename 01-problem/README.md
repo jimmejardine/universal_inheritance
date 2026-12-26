@@ -8,7 +8,7 @@
 |---|---|---|
 | 1 | [Wealth concentration](wealth-concentration.md) | Top 1% US wealth share ~30%, up from ~22–25% in late 1970s; UBS reports 2023 was the first year heirs inherited more billionaire wealth than new founders created |
 | 2 | [Social mobility](mobility.md) | US/UK income elasticity ≈ 0.47–0.50 vs Denmark ≈ 0.15; wealth elasticity is roughly double the income elasticity everywhere measured |
-| 3 | [Housing and the generational gap](housing.md) | US median first-time buyer age rose from 28 (1991) to 38 (2024); UK home-ownership among 25–34s fell from ~51% (late 1980s) to ~28% (mid-2010s) |
+| 3 | [Housing and the generational gap](housing.md) | US median first-time buyer age rose from 28 (1991) to 38 (2024) and 40 (2025–26); UK home-ownership among 25–34s fell from ~51% (late 1980s) to ~28% (mid-2010s) |
 | 4 | [Political capture by concentrated wealth](political-capture.md) | Gilens & Page: median-voter preferences have near-zero independent effect on US policy once elite preferences are controlled for |
 | 5 | [Meritocratic legitimacy](meritocracy-legitimacy.md) | US trust in government: ~73% (1958) → mid-teens (2020s); belief "hard work is rewarded" moving toward luck/connections pole |
 | 6 | [The rentier economy](rentier-economy.md) | US labour share ~64% (1970) → ~57% (2019); Rognlie's decomposition attributes nearly all the gain to housing |

@@ -7,7 +7,7 @@
 - UK house prices rose from roughly 4× average earnings in 1997 to around 8× in 2022, with the ratio peaking above 9× in London and the South East; the long-run average before the late 1990s was closer to 4× [1][2].
 - In the US, the Case-Shiller Home Price Index has grown substantially faster than median household income since the mid-1980s; the price-to-income ratio on a national basis roughly doubled between 1985 and the early 2020s, though it remains below UK levels [3][4].
 - The median age of a UK first-time buyer rose from around 29 in the mid-1990s to 34 in 2022–23 according to English Housing Survey data, with first-time buyers in London now typically in their mid-to-late thirties [5][6].
-- In the US, the National Association of Realtors reported the median first-time buyer age reached an all-time high of 38 in 2024, up from 28 in 1991 — the largest generational shift in the series [7].
+- In the US, the National Association of Realtors reported the median first-time buyer age reached 38 in 2024 and an all-time high of 40 in 2025, where it remained in 2026 — up from 28 in 1991, the largest generational shift in the series [7].
 - Legal & General's "Bank of Mum and Dad" research has consistently found that parental/family help funds a very large share of UK first-time purchases; recent iterations estimate family assistance is involved in roughly half of purchases by under-35s, with lending volumes that would make BoMaD equivalent to a top-ten UK mortgage lender in some years [8].
 - Resolution Foundation finds that owner-occupation among those aged 25–34 in the UK fell from around 51% in the late 1980s to roughly 28% by the mid-2010s, partially recovering since; boomers at the same age were roughly twice as likely to own [9][10].
 - US Federal Reserve Survey of Consumer Finances data show households headed by under-35s held a smaller share of national wealth in 2019 than the same age group did in 1989, with housing equity the single largest component of the gap; millennials reached age 40 holding materially less real housing wealth than boomers did at 40 [11][12].
@@ -24,7 +24,7 @@ The defining UK datapoint is the Nationwide / ONS house-price-to-earnings ratio.
 | 1990s | ~29 | 3–4 (trough mid-90s) | ~30 |
 | 2000s | ~30–31 | 5–7 | ~31–32 |
 | 2010s | ~32 | 6–8 | ~32–33 |
-| 2020–24 | 34 (2022–23) | ~8 nationally, ~9+ London | 38 (2024, NAR) |
+| 2020–24 | 34 (2022–23) | ~8 nationally, ~9+ London | 38 (2024, NAR); 40 (2025 and 2026) |
 
 Sources: English Housing Survey; ONS/Nationwide HPI-to-earnings series; NAR Profile of Home Buyers and Sellers. Pre-1995 UK first-time buyer ages are estimated from lender data and should be treated as indicative.
 
@@ -42,7 +42,7 @@ The inheritance loop closes here. HMRC inheritance-tax receipts statistics show 
 4. [FRED — Real Median Household Income](https://fred.stlouisfed.org/series/MEHOINUSA672N)
 5. [English Housing Survey — Home-ownership report (annual)](https://www.gov.uk/government/collections/english-housing-survey)
 6. [Resolution Foundation — Housing Outlook reports](https://www.resolutionfoundation.org/publications/)
-7. [National Association of Realtors — 2024 Profile of Home Buyers and Sellers](https://www.nar.realtor/research-and-statistics/research-reports/highlights-from-the-profile-of-home-buyers-and-sellers)
+7. [National Association of Realtors — Profile of Home Buyers and Sellers (2024 edition: 38; 2025 edition: 40)](https://www.nar.realtor/research-and-statistics/research-reports/highlights-from-the-profile-of-home-buyers-and-sellers); 2026 edition: ["First-time home buyer share inches up to 22%; median age remains at record high of 40"](https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40)
 8. [Legal & General — Bank of Mum and Dad research](https://group.legalandgeneral.com/en/newsroom)
 9. [Resolution Foundation — Home ownership in the UK](https://www.resolutionfoundation.org/publications/home-improvements/)
 10. [Resolution Foundation — Intergenerational Audit for the UK](https://www.resolutionfoundation.org/publications/intergenerational-audit-for-the-uk-2023/)
