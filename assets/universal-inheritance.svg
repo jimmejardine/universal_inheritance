@@ -60,6 +60,8 @@
     <tspan x="80" y="532">while you are alive</tspan>
     <tspan x="80" y="566">Anything left to a spouse</tspan>
     <tspan x="80" y="600">Gifts to charity</tspan>
+    <tspan x="80" y="634">Giving itself: spread it as widely</tspan>
+    <tspan x="80" y="656">as you like</tspan>
   </text>
 
   <line x1="80" y1="745" x2="1120" y2="745" stroke="#e7e7e7" stroke-width="2"/>
@@ -118,7 +120,7 @@
   <!-- Footnote -->
   <text font-size="14" fill="#666666">
     <tspan x="80" y="1302">UK figures; each country sets its own from local house prices and earnings. Amy and Ben are an illustration.</tspan>
-    <tspan x="80" y="1323">Funding: the tax is projected to cover the £50,000 once it matures; for the first 15–20 years the gap is bridged by borrowing</tspan>
-    <tspan x="80" y="1344">against future receipts. Projections are illustrative. Sources: IFS (2021), HMRC, ONS. Details in 02-proposal/.</tspan>
+    <tspan x="80" y="1323">Funding (central estimate): receipts cover about £12,000–21,000 per person at launch and the full £50,000 around the</tspan>
+    <tspan x="80" y="1344">mid-2040s; the long run is not yet established. Illustrative. Sources: IFS (2021), HMRC, ONS. See 02-proposal/arithmetic.md.</tspan>
   </text>
 </svg>

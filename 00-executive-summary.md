@@ -11,7 +11,7 @@
 | Recipient-based, lifetime-cumulative | The tax falls on what a *person receives* over their lifetime, not on what a *dead person leaves*. Nothing is taken from the deceased. |
 | 0% below £500k / $750k per recipient | Roughly 90% of heirs pay nothing — IFS projections put even the top tenth of inheritors born in the 1980s at just under £500k received [2]; a couple's two children receive £1m tax-free between them. For most families who pay inheritance tax today, this is a tax **cut**. |
 | 100% above the threshold | Beyond a generous inheritance, the excess funds every citizen's start rather than a dynasty's continuation. |
-| A £50k / $60k endowment at 25, for everyone | Universal inheritance, unconditional, funded by the tax — fully once the tax matures, with the first 15–20 years bridged ([02-proposal/arithmetic.md](02-proposal/arithmetic.md)). The manifesto leads with this, not the tax. |
+| A £50k / $60k endowment at 25, for everyone | Universal inheritance, unconditional, funded by the tax — about £12–21k per person at launch and the full £50k around the mid-2040s peak on central estimates; the long run after the first generation is not yet established ([02-proposal/arithmetic.md](02-proposal/arithmetic.md)). The manifesto leads with this, not the tax. |
 | Engineered against the historical failure pattern | Deferral for farms and businesses, unlimited spousal relief (no widow or widower ever taxed), exit tails, trust look-through — each answering a specific failure that killed a real inheritance tax somewhere. |
 
 ## Is the thesis reasonable?
@@ -29,13 +29,13 @@ The premise section [00-capitalism/](00-capitalism/) establishes what we are def
 
 ## What we concede
 
-Credibility requires stating what the proposal cannot do. It cannot tax the untaxable inheritances — parental time, education, networks — though it removes the compounding capital that converts them into dynasties. It will lose some fortunes to emigration; the design keeps that loss small and survivable, not zero. Its transition is its most vulnerable decade. And a genuine value conflict with the liberty to give remains at the top of the distribution — a price to be argued for openly, not defined away. See [04-case-against/](04-case-against/).
+Credibility requires stating what the proposal cannot do. It cannot tax the untaxable inheritances — parental time, education, networks — though it removes the compounding capital that converts them into dynasties. It will lose some fortunes to emigration; the design keeps that loss small and survivable, not zero. Its transition is its most vulnerable decade. A fixed £50,000 is not shown to be self-financing at launch or after the mid-2040s peak, and the very rich can lawfully give their fortunes away in £500,000 parcels instead of paying ([16-second-order/mass-dispersal.md](16-second-order/mass-dispersal.md)). And a genuine value conflict with the liberty to give remains at the top of the distribution — a price to be argued for openly, not defined away. See [04-case-against/](04-case-against/).
 
 ## The single most important design choice
 
 Every serious historical proposal pairs the tax on large inheritances with a universal benefit to those currently inheriting nothing. Pure confiscation without the redistribution half has no credible intellectual proponent and no political future. The endowment is therefore not an add-on but the load-bearing element three times over: **morally** (it converts the tax from taking to giving every citizen a real start), **politically** (a concrete £50k promise to every young voter — and every swing voter's grandchildren — is the single biggest polling lever), and **structurally** (once enacted, up to ~890,000 new stakeholders a year (~700,000 on the narrowest eligibility rules) make repeal politically prohibitive — the endowment is the tax's bodyguard).
 
-**Lead with the universal inheritance. The 100% rate is how it is paid for, in full once the tax matures.**
+**Lead with the universal inheritance. The 100% rate is how it is paid for; how fully, and for how long, is the open question set out in [02-proposal/arithmetic.md](02-proposal/arithmetic.md).**
 
 ## Sources
 

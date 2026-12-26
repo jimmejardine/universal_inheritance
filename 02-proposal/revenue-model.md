@@ -9,7 +9,7 @@
 - Behavioural attrition is large by design: every pound the tax "loses" to wider dispersal or charitable giving is the policy working, not failing (§4).
 - The universal endowment costs ~£35–45bn/year in the UK (illustrative: ~890,000 residents aged 25 at the ONS mid-2024 count [3] × £50,000 = ~£45bn; residence-eligibility rules would trim the cohort toward the ~700,000 UK-born) and ~$270bn/year in the US (illustrative: ~4.5m aged 25 in July 2024 [4] × $60,000).
 - Existing UK IHT raised £7.5bn in 2023–24 and £8.2bn in 2024–25 (HMRC receipts) [5]; the central £10–25bn net range is roughly 1.5–3× that, though the pessimistic tail in [arithmetic.md](arithmetic.md) §3 falls back toward parity.
-- Early years run a funding deficit; mature years (2040s flows) plausibly run a surplus. The bridge options are set out in [`../15-transition/revenue-bridge.md`](../15-transition/revenue-bridge.md).
+- Early years run a funding deficit; mature years (2040s flows) reach rough balance on central assumptions and a surplus only on optimistic ones; what follows the peak is bounded in [arithmetic.md](arithmetic.md) §7. The bridge options are set out in [`../15-transition/revenue-bridge.md`](../15-transition/revenue-bridge.md).
 - Politically, the number that matters is "is my endowment funded?"; structurally, the number that matters is the share of dynastic wealth that fails to reach a single concentrated heir — which rises even as measured revenue falls (§8; [`../09-objections/spend-it-all.md`](../09-objections/spend-it-all.md)).
 
 ## 1. The flow: what passes each year

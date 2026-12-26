@@ -2,6 +2,30 @@
 
 **Executive summary.** Not at launch, plausibly at maturity: on today's ~£104bn/yr transfer flow the tax nets an illustrative £10–25bn/yr (central ~£13–15bn, pessimistic tail below £10bn) against an endowment cost of £35–45bn/yr, while on the mid-2040s flow (>£230bn/yr) central scenarios reach ~£30–40bn — roughly covering the (smaller-cohort, wage-indexed) cost — and optimistic scenarios ~£60bn with clear surplus. This file is the single owner of the scheme's quantitative logic: every other file's revenue and cost figures reconcile to the tables below, and **every modelled number is illustrative pending the micro-simulation specified in §5**.
 
+## The fund in five numbers
+
+The short answer, before the working. All figures are illustrative, UK, today's prices, and derived from the tables below.
+
+| Question | Answer |
+|---|---|
+| What does £50,000 for every 25-year-old cost? | **£35–45bn a year** (700,000–890,000 recipients, depending on eligibility rules) |
+| What does the tax bring in? | Central: **£11–15bn a year on today's flows, £30–40bn at the mid-2040s peak**. Pessimistic: £3–8bn, then £10–15bn. Optimistic: £20–25bn, then £55–60bn (§3) |
+| What amount per person do the receipts actually cover? | Central: **about £12,000–21,000 at launch, about £40,000–56,000 at the mid-2040s peak** (table below) |
+| When does a fixed £50,000 become self-financing year by year? | Central: **15–20 years after the 100% rate starts**, about 20–25 years after the scheme begins. Optimistic: roughly 10 years (interpolated). Pessimistic: never |
+| Does it stay self-financing after the first generation? | **Not shown.** The mid-2040s peak is pre-scheme wealth passing on once. The long-run base is smaller by an unknown amount; a bounded estimate puts the central long-run amount at about £20,000–28,000 per person (§7) |
+
+**Receipts-backed amount per person** (net receipts ÷ people turning 25):
+
+| Scenario | At launch (700,000–890,000 recipients) | Mid-2040s peak (710,000–760,000 recipients) |
+|---|---|---|
+| Pessimistic | £3,000–11,000 | £13,000–21,000 |
+| **Central** | **£12,000–21,000** | **£40,000–56,000** |
+| Optimistic | £22,000–36,000 | £72,000–85,000 |
+
+The mid-2040s cohort is taken as 15–20% smaller than today's 890,000, following §1 (unverified, a §5 input). Because the endowment is wage-indexed, the £50,000 target is itself higher in today's prices by then: about £60,000 if real wages grow 1% a year (illustrative).
+
+**Two things the annual crossover hides.** First, reaching annual balance is not the same as repaying the bridge. On the central case mature receipts are "roughly at par" with cost (§3), which leaves little or nothing to retire a peak borrowing of £75–125bn (§4); only the optimistic case repays it. Second, the crossover is reached at the top of a one-off demographic and pre-scheme wealth peak. §7 sets out what follows it and costs three alternative rules for setting the amount.
+
 ## Key findings
 
 - The verified anchors: UK private wealth ~£13.6tn (stock) [3]; annual inheritance flow ≈£98bn (FYE 2020, 2021/22 prices) plus ≈£6bn/yr lifetime gifts ≈ **£104bn/yr** [1][2]; projected ~2.4× by the mid-2040s — **over £230bn/yr** [1]; ~890,000 residents aged 25 [5].
@@ -91,7 +115,7 @@ The stock view of the same arithmetic — the fund architecture, borrowing logic
 | | Annual endowment obligation | £43–45bn/yr full-rate (wage-indexed) | Or ~£31bn/yr at the £35k-start escalator variant |
 | | Commencement taper (one-off) | ~£70–90bn spread over ~4 cohorts | [endowment-delivery.md](endowment-delivery.md) §6 |
 
-The fund's solvency test is intertemporal, not annual: assets (reserve + receivable + stakes) against liabilities (borrowing + obligations) across the whole transition. On central assumptions the balance sheet closes — borrowing peaks and self-amortises as mature receipts arrive; on pessimistic assumptions it does not close without either the escalator staying at a lower amount or the sunset-dated supplements weighed in [revenue-bridge.md](../15-transition/revenue-bridge.md) (option F).
+The fund's solvency test is intertemporal, not annual: assets (reserve + receivable + stakes) against liabilities (borrowing + obligations) across the whole transition. On central-to-optimistic assumptions the balance sheet closes — borrowing peaks and self-amortises as mature receipts arrive — but only where mature receipts exceed cost; at the central "roughly at par" the debt is serviced, not retired (§7.3); on pessimistic assumptions it does not close without either the escalator staying at a lower amount or the sunset-dated supplements weighed in [revenue-bridge.md](../15-transition/revenue-bridge.md) (option F).
 
 ## 5. What would settle it: the micro-simulation
 
@@ -105,7 +129,7 @@ This is the single named research task that every quantitative flag in the repo 
 4. **Birth-cohort projections** — the denominator: cohort sizes turning 25 each year through the 2050s (sizes the cost line).
 5. **Ireland CAT administrative data (if obtainable)** — the only operating per-recipient lifetime-threshold regime; the natural experiment for dispersal elasticity, the parameter nothing else measures.
 
-**Outputs that replace this file's placeholders:** the share of flow above £500k per recipient (replacing the 30–40% inference); dispersal-elasticity bounds; the full receipts path with sensitivity bands; the crossover year; peak bridge borrowing; threshold-variant sensitivities (£250k/£750k/£1m, and the per-rung yields of the declined descending-ratchet variant in [thresholds.md](thresholds.md) §2); and the **tier decomposition of the above-threshold flow** — how much of the gross originates from >£700m, £100m–£700m, £10m–£100m, and sub-£10m estates, with situs-mobility composition per tier — the input that turns the tiered-flight scenarios of [`../08-capital-flight/confiscatory-stakes.md`](../08-capital-flight/confiscatory-stakes.md) §3 from illustration into estimate.
+**Outputs that replace this file's placeholders** (including a second-generation run for §7 and dispersal behaviour by tier): the share of flow above £500k per recipient (replacing the 30–40% inference); dispersal-elasticity bounds; the full receipts path with sensitivity bands; the crossover year; peak bridge borrowing; threshold-variant sensitivities (£250k/£750k/£1m, and the per-rung yields of the declined descending-ratchet variant in [thresholds.md](thresholds.md) §2); and the **tier decomposition of the above-threshold flow** — how much of the gross originates from >£700m, £100m–£700m, £10m–£100m, and sub-£10m estates, with situs-mobility composition per tier — the input that turns the tiered-flight scenarios of [`../08-capital-flight/confiscatory-stakes.md`](../08-capital-flight/confiscatory-stakes.md) §3 from illustration into estimate.
 
 ## 6. Honest limits
 
@@ -114,7 +138,56 @@ This is the single named research task that every quantitative flag in the repo 
 - **Whether the £98bn flow nets out inter-spousal transfers is unverified.** If it does not, a slice of the gross base is timing-deferred rather than currently available, thinning early receipts further.
 - **The gift base may be understated.** The RF £6bn figure is adopted; the IFS ~20%-of-flow estimate would raise the base ~£14bn/yr [7].
 - **The 2040s cost line is doubly uncertain**: smaller cohorts cut it, wage indexation raises it, and residence-eligibility rules move it by ±£10bn/yr today.
+- **The second generation is unmodelled.** Every scenario above runs on pre-scheme wealth; §7 bounds the long-run base by judgement only.
+- **Top-tier mass dispersal is not in the scenario shares.** A fortune spread at £500k per head across hundreds or thousands of recipients sends nothing to the fund; the effect and the partial offset from used-up allowances are in [`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md).
 - **All scenario compositions are illustrative pending §5.** They are constrained to sum to 100% and calibrated to be consistent with the per-channel evidence cited, but they are planning numbers, not forecasts.
+
+## 7. Long-run sustainability: after the first generation
+
+**The question.** Every receipts figure above is drawn from wealth accumulated before the scheme existed. The mid-2040s flow of over £230bn a year [1] is the post-war generations' wealth passing on, much of it itself built on earlier inheritance. Once the scheme has run for a generation, nobody starts adult life with more than £500,000 of received wealth plus the endowment. The tax base is then only wealth that one person builds within one lifetime, holds to death, and leaves in amounts their recipients cannot absorb under their thresholds. No file in this repository had modelled that base; this section bounds it.
+
+### 7.1 The assumptions that sustainability rests on
+
+1. **Large fortunes keep being built within a single lifetime.** The scheme leaves lifetime accumulation untaxed precisely so that this continues.
+2. **A meaningful share of them reaches the fund.** The central composition in §2.3 already has only 35–45% of each above-threshold pound arriving; dispersal, charity, consumption and flight take the rest. Mass dispersal by the largest fortunes ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)) lowers it further.
+3. **Asset values grow at least as fast as wages.** The base is asset wealth; the endowment is wage-indexed. If wages outgrow asset values the cost outruns the base.
+4. **Cohort sizes stay near projections.** Each 100,000 extra recipients costs £5bn a year.
+5. **The bridge debt is repaid out of the peak**, not rolled into the lower-receipts decades that follow it.
+
+### 7.2 How much of the base survives: what the evidence does and does not say
+
+- Alvaredo, Garbinti and Piketty estimate that inherited wealth was about 50–60% of aggregate private wealth in Europe (France, the UK, Germany, Sweden) around 2010 and rising, up from 30–40% in 1950–80; the US pattern is similar but less marked and more uncertain [11]. The older Kotlikoff–Summers versus Modigliani dispute spans roughly 20–80% ([`../16-second-order/macro.md`](../16-second-order/macro.md) §1).
+- At the very top, most current fortunes are classed as self-made: 71% of the 2025 Forbes 400 by Forbes's own scoring [12]. That scoring is contested (it counts founders who started with substantial family capital), and it describes the United States.
+- **No source measures the quantity needed here**: the share of above-threshold *flow* that would still exist if no one had ever received more than £500,000. It is not the same as either figure above. Compounding over a lifetime means an inherited seed accounts for more of a final estate than its face value; in the other direction, removing heirs' capital leaves more room for new builders.
+
+The range used below is therefore judgement, not a finding: the long-run above-threshold base is taken as **30%, 50% or 75% of its mid-2040s level**. A further, separate effect is that the mid-2040s is a demographic peak in deaths as well as in wealth; that decline is not sized here.
+
+| Long-run base as a share of the mid-2040s base | Central net receipts | Receipts-backed amount per person |
+|---|---|---|
+| 30% (low) | £9–12bn | £12,000–17,000 |
+| **50% (middle)** | **£15–20bn** | **£20,000–28,000** |
+| 75% (high) | £22–30bn | £30,000–42,000 |
+
+On the optimistic composition (60% of each above-threshold pound reaching the fund) the middle case gives about £36,000–42,000. **On no combination examined here do long-run receipts cover a fixed, wage-indexed £50,000.** That is a statement about this bounded exercise, not a forecast; the micro-simulation in §5 needs a second-generation run to replace it.
+
+### 7.3 Three ways to set the amount
+
+A stylised receipts path is used to compare them: flat at the launch level for five years, rising in a straight line to the mid-2040s peak by year 20, holding for ten years, declining over twenty years to the long-run level, then constant. Cohort 735,000; opening reserve £50bn (§4); fund assets and debt both at a 3% real rate, the expected real return Norway's fiscal rule assumes for its fund [13]. Constant prices relative to wages (assumption 3 holds). This is an illustration of shape, not a projection.
+
+| | (i) Fixed £50,000 with borrowing (current design) | (ii) Dividend rule, £50,000 as target | (iii) Level amount, peak surplus banked |
+|---|---|---|---|
+| How the amount is set | Promised in advance | Each year: smoothed net receipts ÷ people turning 25 | One fixed amount the whole receipts path can pay for in perpetuity |
+| At launch (central) | £50,000 | £12,000–21,000 | About £30,000–37,000 |
+| At the mid-2040s peak (central) | £50,000 | £40,000–56,000 | Same |
+| Long run (central, middle case) | £50,000 only with permanent co-funding of roughly £17–22bn a year | £20,000–28,000 | Same |
+| Borrowing | £75–125bn at peak (§4); in the stylised path it is never repaid, because central receipts never exceed cost | None | Early borrowing of up to about £20–100bn, repaid from the peak, then a standing fund of £50bn or more |
+| Pessimistic scenario | Permanent co-funding from the first year | £3,000–11,000, rising to £13,000–21,000 | About £13,000–15,000 |
+| Optimistic scenario | Funded with surplus through the peak; long run about par | £22,000–36,000, rising to £72,000–85,000 | About £49,000–60,000 |
+| Main weakness | Depends on money the tax may never raise | People born in different years receive very different amounts, and the amount falls after the peak | The amount must be chosen before the long-run base is known; set too high, it becomes option (i) |
+
+Both rule-based options have working precedents. Alaska's Permanent Fund paid dividends for decades by statutory formula (half of 21% of the fund's net income over the preceding five years), and since 2018 draws a set percentage of the fund's five-year average market value [14]. Norway limits spending to the fund's expected real return, estimated at 3% [13].
+
+**What this means for the headline.** On the repository's own central numbers, £50,000 is the amount the tax can pay at the top of a one-generation peak. It is not shown to be payable at launch without borrowing, and it is not shown to be payable after the peak. The headline amount is left unchanged across the repository pending the author's choice between these rules; this section is the basis for that choice.
 
 ## Sources
 
@@ -128,3 +201,7 @@ This is the single named research task that every quantitative flag in the repo 
 8. [Joulfaian, D. — "Estate Taxes and Charitable Bequests by the Wealthy," NBER Working Paper 7663 (2000)](https://www.nber.org/papers/w7663) — bequest price elasticity ≈ −0.7.
 9. [Bakija, J., Gale, W. & Slemrod, J. — "Charitable Bequests and Taxes on Inheritance and Estates," NBER Working Paper 9661 (2003)](https://www.nber.org/papers/w9661) — elasticity ≈ −2.1.
 10. [Kleven, H., Landais, C., Muñoz, M. & Stantcheva, S. — "Taxation and Migration: Evidence and Policy Implications," *JEP* 34(2), 2020](https://www.aeaweb.org/articles?id=10.1257/jep.34.2.119) — tax-driven mobility concentrated in specific highly mobile groups.
+11. [Alvaredo, F., Garbinti, B. and Piketty, T. — "On the Share of Inheritance in Aggregate Wealth: Europe and the USA, 1900–2010" (working paper 2015; *Economica* 84(334), 2017)](https://assets.publishing.service.gov.uk/media/57a0899940f0b652dd0002e8/60957_AlvaredoGarbintiPiketty2015.pdf) — inheritance share 70–80% to 1910, 30–40% in 1950–80, 50–60% around 2010; summarised by [Garbinti for the Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications/share-inheritance-aggregate-wealth).
+12. [Forbes — The Forbes 400 list of wealthiest Americans: facts and figures (2025)](https://www.forbes.com.au/news/billionaires/inside-forbes-ranking-of-the-richest-us-billionaires/) — 71% self-made on Forbes's scoring, up from 67%; see also [Wikipedia, "Forbes 400"](https://en.wikipedia.org/wiki/Forbes_400) for the scoring method and the Institute for Policy Studies' criticism of it.
+13. [Norwegian Ministry of Finance — The Norwegian Fiscal Policy Framework](https://www.regjeringen.no/en/topics/the-economy/norwegian-economy/the-norwegian-fiscal-policy-framework/id418083/) — fund spending to follow the expected real return, estimated at 3% (4% before the 2018 budget); confirmed in the [IMF's 2025 Article IV report on Norway](https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1norea2025002-source-pdf.ashx).
+14. [Alaska Permanent Fund Corporation — Fund structure](https://apfc.org/fund-structure/) — percent-of-market-value draw on the average of the first five of the preceding six fiscal years (AS 37.13.140(b), enacted 2018); statutory dividend formula described in [Anchorage Daily News, "Myths, misconceptions and the history of the Alaska PFD formula in state law" (23 October 2019)](https://adn.com/opinions/2019/10/23/myths-misconceptions-and-the-history-of-the-alaska-pfd-formula-in-state-law).

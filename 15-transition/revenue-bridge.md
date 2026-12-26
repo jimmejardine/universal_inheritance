@@ -48,7 +48,7 @@ All figures illustrative, UK, constant prices, **to be replaced by micro-simulat
 | 6–10 (Phase 3 launch) | 100% rate in force but ledgers young and forestalling shadow at its deepest: £20–30bn/yr | Full endowment £43–45bn/yr | Annual gap £13–25bn: met from reserve, then fund borrowing; peak cumulative borrowing plausibly £75–125bn |
 | 11–15 | Ledgers filling; first post-commencement generation's large bequests arriving: £30–40bn/yr | £44–47bn/yr (wage-indexed) | Gap narrows; borrowing peaks and plateaus |
 | 16–20 | Wealth-holding cohorts' mortality peak approaching; forestalling shadow expired: £40–55bn/yr | £46–49bn/yr | Approaching balance; upper-range receipts begin retiring bridge debt |
-| 20+ | Mature regime | Endowment fully funded | Structural surplus to general revenue, per [`../02-proposal/README.md`](../02-proposal/README.md) |
+| 20+ | Mid-2040s peak, then a smaller long-run base | Funded at the peak on central-to-optimistic assumptions | No structural surplus is established: central receipts are roughly at par at the peak and the long-run base is lower by an unmodelled amount ([`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7) |
 
 The receipts lines above sit in the central-to-optimistic band of the consolidated scenario table in [`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §3; on its pessimistic composition the bridge runs longer and peak borrowing higher.
 

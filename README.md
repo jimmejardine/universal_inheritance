@@ -10,9 +10,9 @@
 
 - **You keep** everything you earn, own or spend while you are alive, and each of your children can receive £500,000 from you untouched. Roughly 90% of heirs would lose nothing.
 - **Everyone gets** £50,000 at 25, whatever their parents have.
-- **Who pays:** only the windfall above £500,000 per recipient, the part that would otherwise found a dynasty.
+- **Who pays:** only the windfall above £500,000 per recipient, the part that would otherwise found a dynasty. There is no tax on giving: spread a fortune widely enough and none of it is taxed.
 
-The tax is projected to cover the endowment once it matures; the first 15–20 years are bridged ([the arithmetic](02-proposal/arithmetic.md)). Figures are the UK calibration; the US ($750,000 / $60,000) and Dutch (€700,000 / €50,000) versions are in [thresholds](02-proposal/thresholds.md).
+On central estimates the tax covers about £12,000–21,000 per person at launch and the full £50,000 around the mid-2040s peak; whether it stays covered after that first generation is not yet established ([the arithmetic](02-proposal/arithmetic.md)). Figures are the UK calibration; the US ($750,000 / $60,000) and Dutch (€700,000 / €50,000) versions are in [thresholds](02-proposal/thresholds.md).
 
 **Read next:** the [2-minute pitch](14-communications/pitches.md#2-the-2-minute-elevator-pitch) · the [executive summary](00-executive-summary.md) · the [case against](04-case-against/)
 
@@ -20,7 +20,7 @@ The tax is projected to cover the endowment once it matures; the first 15–20 y
 
 **The offer.** Every one of your children can receive up to **£500,000 from you, entirely tax-free** — on IFS figures, roughly 90% of heirs would receive everything they inherit untouched. And every citizen, whatever their parents have, receives a **£50,000 endowment at 25**: a universal inheritance, guaranteed.
 
-**How it is paid for.** A 100% tax on whatever a person *receives* above that £500,000 lifetime threshold. Nothing is taken from the dead; nobody's life's work is touched while they live; the tax falls only on the windfall an heir did nothing to earn, above a threshold most will never reach. Only the excess that would otherwise found a dynasty funds everyone else's start — in full once the tax matures, with the first 15–20 years bridged ([the arithmetic](02-proposal/arithmetic.md)). [The full specification →](02-proposal/)
+**How it is paid for.** A 100% tax on whatever a person *receives* above that £500,000 lifetime threshold. Nothing is taken from the dead; nobody's life's work is touched while they live; the tax falls only on the windfall an heir did nothing to earn, above a threshold most will never reach. Only the excess that would otherwise found a dynasty funds everyone else's start — in full only around the mid-2040s peak on central estimates, with the early years bridged and the long run not yet established ([the arithmetic](02-proposal/arithmetic.md)). [The full specification →](02-proposal/)
 
 **Why now.** The largest wealth transfer in history — $124 trillion in the US alone through 2048, some $105 trillion of it going to heirs — is underway, and 2023 was the first year on record in which new billionaires acquired more wealth by inheritance than by entrepreneurship. The median American first-time homebuyer was 28 in 1991; she is 40 now. When the return on owning assets outruns the growth of wages, effort stops being the way up — and every ailment we file under "late-stage capitalism" (immobility, unaffordable housing, political capture, the quiet fatalism of the young) traces back to the same root: capital compounding across generations, largely untaxed at the moment of transfer. [The diagnosis →](01-problem/)
 
@@ -33,9 +33,10 @@ Some things a fly-by sceptic probably doesn't know:
 - **"The rich will just leave" is weaker than it sounds.** The wealthy are embedded elites — late-career, married, business-anchored. Even the single most inconvenient study, which found 35% of billionaires left US states with an estate tax, concluded the tax *still raised more revenue than the migration lost* for the vast majority of states. [The capital-flight evidence →](08-capital-flight/)
 - **Wealth is roughly twice as heritable as income**, in every country with the data — which is why income-focused mobility policy keeps under-shooting. [Mobility →](01-problem/mobility.md)
 - **The endowment is the tax's bodyguard.** Up to around 890,000 new 25-year-old stakeholders every year in the UK make repeal politically prohibitive — the design answer to the fate of every inheritance tax that came before. [Entrenchment →](02-proposal/constitutional-design.md)
+- **It is a limit on receiving, never on giving.** The giver pays nothing and may give to as many people as they like; only one person receiving more than £500,000 is taxed. [What happens when the very rich do exactly that →](16-second-order/mass-dispersal.md)
 - **We steelman the case against ourselves.** The six strongest objections — family business, capital flight, the bequest motive, liberty, state failure, model risk — are given their best form, and where a residual survives, we say so. [The case against →](04-case-against/)
 
-**Lead with the universal inheritance. The 100% rate is how it is paid for, in full once the tax matures.** That ordering — a generous family inheritance below the line, a universal one above it — is the whole political design, and this repository builds the evidence-based case for it: diagnosis, full mechanism, honest objections, and the strategy for making it mainstream. Quantitative claims have been checked against primary sources and cited; the handful that could not be confirmed are marked "(unverified)" in the linked files rather than asserted.
+**Lead with the universal inheritance. The 100% rate is how it is paid for — how fully, and for how long, is set out in [the arithmetic](02-proposal/arithmetic.md).** That ordering — a generous family inheritance below the line, a universal one above it — is the whole political design, and this repository builds the evidence-based case for it: diagnosis, full mechanism, honest objections, and the strategy for making it mainstream. Quantitative claims have been checked against primary sources and cited; the handful that could not be confirmed are marked "(unverified)" in the linked files rather than asserted.
 
 **Start with the [executive summary](00-executive-summary.md), or dive in below.**
 

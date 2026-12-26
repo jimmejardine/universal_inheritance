@@ -36,6 +36,7 @@ The US estate tax fell on roughly the wealthiest 2% of Americans during the repe
 | "windfall," "unearned fortune" | "death tax" — never repeat it, even to rebut | Negating a frame activates it (Lakoff); see [inoculation.md](inoculation.md) for the one sanctioned exception |
 | "earn your way, don't inherit your way" | "politics of envy" (even to deny it) | Meritocratic self-image is the centre-right's own vocabulary |
 | "an inheritance floor for everyone, a ceiling for no one under £500k" | "confiscation," "abolishing inheritance" | The proposal *extends* inheritance to all; the threshold means most families are untouched ([02-proposal/thresholds.md](../02-proposal/thresholds.md)) |
+| "a limit on receiving, never on giving" | "a tax on what you leave," "taxed twice" | The giver never pays and can give without limit; only one person receiving more than £500k is taxed. Strongest with wealthy, conservative and libertarian audiences; elsewhere it can read as a loophole, so pair it with "the fortune still gets broken up" ([debate-toolkit.md](debate-toolkit.md), [`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)) |
 | "the kid who inherits nothing" | "the poor," "the disadvantaged" | Individual and vivid versus statistical and pity-coded ([narratives.md](narratives.md)) |
 | "family farms are protected — in writing, first" | (silence on farms) | Hard cases must be pre-conceded, not defended reactively ([02-proposal/carveouts.md](../02-proposal/carveouts.md)) |
 

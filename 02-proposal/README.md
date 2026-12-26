@@ -49,7 +49,7 @@ The ten files describe one policy, not ten. The logic chain:
 
 - **Not a "death tax."** The tax falls on the recipient, not the estate. Nothing is taken from the deceased.
 - **Not confiscation of ordinary inheritance.** Roughly 90% of recipients would be entirely unaffected at the baseline threshold; those who are affected are by construction receiving sums several times the median lifetime earning capacity.
-- **Not state revenue-grabbing.** Proceeds are hypothecated to the universal endowment; general revenue receives only the surplus once every 25-year-old has been paid.
+- **Not state revenue-grabbing.** Proceeds are hypothecated to the universal endowment; general revenue receives a surplus only if one exists once every 25-year-old has been paid — none is projected on central assumptions ([arithmetic.md](arithmetic.md) §7).
 - **Not unprecedented.** Every element has a historical analogue: [Ireland's Capital Acquisitions Tax](https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx) is recipient-based; the [Mirrlees Review](https://ifs.org.uk/mirrlees-review) proposed a lifetime-receipts tax; Paine, Atkinson, Ackerman–Alstott, and Piketty all paired a transfer tax with a universal grant.
 
 ## Variants considered and rejected (at this pass)
