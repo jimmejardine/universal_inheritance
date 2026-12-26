@@ -13,7 +13,7 @@
 
 ## The universal 30-second answer
 
-> "Here's the whole policy: every 25-year-old in this country gets £50,000 — a deposit, a training fund, a real start. It's paid for by taxing only what any one person *receives* above half a million pounds in inherited windfalls across their whole life. Your house, your savings, your kids — untouched. What changes is that nobody gets to be an aristocrat, and everybody gets an inheritance."
+> "Here's the whole policy: every 25-year-old in this country gets £50,000 — a deposit, a training fund, a real start. The first money towards it comes from taxing what any one person *receives* above half a million pounds in inherited windfalls across their whole life; ordinary taxation covers the rest. Your house, your savings, your kids — untouched. What changes is that nobody gets to be an aristocrat, and everybody gets an inheritance."
 
 ## The universal 2-minute expansion
 
@@ -35,6 +35,8 @@ Add, in order: (1) the Two 25-Year-Olds story with names; (2) the threshold arit
 | 10 | "Parents have a right to provide for their children" | They do — it's the deepest instinct in the debate | Half a million pounds per child, tax-free, protects every normal act of provision; what ends is provision so large it becomes the child's permanent rank | "Every parent in this country *does* provide under this policy — including, for the first time, Ben's" | [09-objections/family.md](../09-objections/family.md), [04-case-against/liberty-autonomy.md](../04-case-against/liberty-autonomy.md) |
 
 **Caution on "no tax on giving".** The line is true and persuasive with wealthy, conservative and libertarian audiences. To a left-leaning audience the same fact sounds like "billionaires can pay nothing", and every pound shared privately is a pound the endowment fund does not receive: if private sharing reached the top fifth of each generation, the fund would have no income on today's flows ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)). With those audiences lead with the structural point — the fortune is broken up either way — and do not claim the fund loses nothing.
+
+**"Who pays for the £50,000?"** Everyone, through ordinary taxation: about £40bn a year, roughly 3% of what the state already collects. The cap on inheritances pays in first, and the more the wealthy choose to pay instead of share, the smaller the bill. Do not say large inheritances pay for it; on the repository's own model they may pay for none of it ([`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7.3).
 
 ## Handling formats
 

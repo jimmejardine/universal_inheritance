@@ -38,6 +38,7 @@ The steelman above is partly assembled from the project's own admissions, which 
 | The Lindblom investment-channel threat "cannot be refuted in advance" | [capital-flight.md](capital-flight.md) |
 | Endowment effects at £50k scale are extrapolated from far smaller experiments | [`../03-case-for/equal-start.md`](../03-case-for/equal-start.md) §2 |
 | The long-run tax base after the first generation is unmodelled; a fixed £50k is not shown to be sustainable beyond the mid-2040s peak | [`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7 |
+| The cap may raise little or nothing if the wealthy share their excess privately, so the endowment is funded from general taxation: up to about £40bn a year (1.3% of national income) that has to be justified against other spending | [`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7.3 |
 | Cultural claims run on 25–40-year horizons and are unfalsifiable in a parliament | [`../16-second-order/family-and-culture.md`](../16-second-order/family-and-culture.md) §5 |
 
 ## The responses that must carry weight

@@ -1,6 +1,6 @@
 # 02 — The Proposal
 
-**Executive summary.** A recipient-based, lifetime-cumulative tax on capital transfers received, with a 0% marginal rate below a per-recipient lifetime threshold and 100% above it, hypothecated to fund a universal citizen's endowment paid at age 25. The design is a direct response to the eight recurring errors that produced the twentieth-century abolition wave documented in [`../05-history/abolitions.md`](../05-history/abolitions.md); every headline commitment below has a named failure mode it is built to avoid.
+**Executive summary.** A recipient-based, lifetime-cumulative tax on capital transfers received, with a 0% marginal rate below a per-recipient lifetime threshold and 100% above it, hypothecated to a universal citizen's endowment paid at age 25; the endowment is a fixed entitlement, and general taxation covers whatever the receipts do not ([arithmetic.md](arithmetic.md) §7.3). The design is a direct response to the eight recurring errors that produced the twentieth-century abolition wave documented in [`../05-history/abolitions.md`](../05-history/abolitions.md); every headline commitment below has a named failure mode it is built to avoid.
 
 ## Headline commitments
 

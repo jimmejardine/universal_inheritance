@@ -22,7 +22,7 @@ The payback mechanism is the book's under-appreciated structural insight, and th
 
 1. **Stakeholding is inheritance reversed.** Instead of a lucky minority inheriting at random ages from particular families, *everyone* inherits at 21–25 from *society*, and repays *society* at death. The intergenerational transfer system is retained but socialised at both ends.
 2. **The estate claim normalises the principle** that estates owe society a first charge before heirs take — the exact moral predicate of a 100% marginal rate above a threshold, arrived at from the benefit side rather than the burden side.
-3. **Self-financing maturity** answers the "permanent new entitlement" objection: in steady state the scheme is a revolving intergenerational fund, not a perpetual draw on general taxation. The fiscal arithmetic of this project's endowment ([../02-proposal/endowment.md](../02-proposal/endowment.md)) uses the same closed-loop logic, with the 100% tax above threshold playing the payback role.
+3. **Self-financing maturity** answers the "permanent new entitlement" objection: in steady state the scheme is a revolving intergenerational fund, not a perpetual draw on general taxation. The fiscal arithmetic of this project's endowment ([../02-proposal/endowment.md](../02-proposal/endowment.md)) aimed at the same closed loop, with the 100% tax above threshold playing the payback role, but no longer relies on it: the endowment is funded from general taxation and the tax's receipts reduce the cost ([../02-proposal/arithmetic.md](../02-proposal/arithmetic.md) §7.3).
 
 ## Justification: freedom, not welfare
 

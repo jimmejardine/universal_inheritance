@@ -1,6 +1,6 @@
-# The Balance Sheet: Is the Endowment Adequately Funded by the Receipts?
+# The Balance Sheet: What the Endowment Costs and How Much the Cap Pays Towards It
 
-**Executive summary.** Not at launch, plausibly at maturity: on today's ~£104bn/yr transfer flow the tax nets an illustrative £10–25bn/yr (central ~£13–15bn, pessimistic tail below £10bn) against an endowment cost of £35–45bn/yr, while on the mid-2040s flow (>£230bn/yr) central scenarios reach ~£30–40bn — roughly covering the (smaller-cohort, wage-indexed) cost — and optimistic scenarios ~£60bn with clear surplus. This file is the single owner of the scheme's quantitative logic: every other file's revenue and cost figures reconcile to the tables below, and **every modelled number is illustrative pending the micro-simulation specified in §5**.
+**Executive summary.** The £50,000 endowment is a fixed entitlement paid from general taxation, costing about £40bn a year; receipts from the 100% rate above £500,000 are paid into the National Endowment Fund and reduce what the Treasury has to add. Do those receipts cover the cost? Not at launch, plausibly at maturity: on today's ~£104bn/yr transfer flow the tax nets an illustrative £10–25bn/yr (central ~£13–15bn, pessimistic tail below £10bn) against an endowment cost of £35–45bn/yr, while on the mid-2040s flow (>£230bn/yr) central scenarios reach ~£30–40bn — roughly covering the (smaller-cohort, wage-indexed) cost — and optimistic scenarios ~£60bn with clear surplus. This file is the single owner of the scheme's quantitative logic: every other file's revenue and cost figures reconcile to the tables below, and **every modelled number is illustrative pending the micro-simulation specified in §5**.
 
 ## The fund in five numbers
 
@@ -8,11 +8,11 @@ The short answer, before the working. All figures are illustrative, UK, today's 
 
 | Question | Answer |
 |---|---|
-| What does £50,000 for every 25-year-old cost? | **£35–45bn a year** (700,000–890,000 recipients, depending on eligibility rules) |
-| What does the tax bring in? | Central: **£11–15bn a year on today's flows, £30–40bn at the mid-2040s peak**. Pessimistic: £3–8bn, then £10–15bn. Optimistic: £20–25bn, then £55–60bn (§3) |
-| What amount per person do the receipts actually cover? | Central: **about £12,000–21,000 at launch, about £40,000–56,000 at the mid-2040s peak** (table below) |
-| When does a fixed £50,000 become self-financing year by year? | Central: **15–20 years after the 100% rate starts**, about 20–25 years after the scheme begins. Optimistic: roughly 10 years (interpolated). Pessimistic: never |
-| Does it stay self-financing after the first generation? | **Not shown.** The mid-2040s peak is pre-scheme wealth passing on once. The long-run base is smaller by an unknown amount; a bounded estimate puts the central long-run amount at about £20,000–28,000 per person (§7) |
+| What does £50,000 for every 25-year-old cost? | **£35–45bn a year** (700,000–890,000 recipients, depending on eligibility rules): about 3% of public sector receipts, about 1.3% of national income |
+| Who pays for it? | **General taxation.** The amount is fixed in law. Receipts from the cap go into the fund first; the Treasury adds the rest each year |
+| What does the cap bring in? | Central: **£11–15bn a year on today's flows, £30–40bn at the mid-2040s peak**. Pessimistic: £3–8bn, then £10–15bn. Optimistic: £20–25bn, then £55–60bn (§3). Less, possibly nothing, if the wealthy share their excess privately |
+| What is left for general taxation? | **£25–40bn a year at launch; £0–18bn at the mid-2040s peak if private sharing stays within the top fifth of each generation; the full cost in the worst case** (table below) |
+| Does the cap ever cover the whole cost? | Only around the mid-2040s peak, and only if private sharing stays narrow. Not at launch, and not shown after the first generation (§7) |
 
 **Receipts-backed amount per person** (net receipts ÷ people turning 25):
 
@@ -24,16 +24,19 @@ The short answer, before the working. All figures are illustrative, UK, today's 
 
 The mid-2040s cohort is taken as 15–20% smaller than today's 890,000, following §1 (unverified, a §5 input). Because the endowment is wage-indexed, the £50,000 target is itself higher in today's prices by then: about £60,000 if real wages grow 1% a year (illustrative).
 
-**If the wealthy share within their own circle.** The table above uses the scenario shares in §2.3, in which 15–40% of above-threshold money is dispersed. If instead those above the threshold routinely pass their excess to the next people down who still have room, the fund receives only what that circle cannot absorb ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)):
+**What general taxation has to add each year** (cost of the endowment minus what the cap pays in), by how far down the distribution the wealthy share their excess privately ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md)):
 
-| Private sharing reaches the top… | At launch | Mid-2040s peak | Long run |
+| Private sharing reaches the top… | At launch (cost about £40bn) | Mid-2040s peak (cost about £46bn) | Long run (cost about £46bn) |
 |---|---|---|---|
-| 10% of each generation | £3,000–11,000 | £46,000–68,000 | £4,000–42,000 |
-| 20% | £0 | £38,000–54,000 | £0–22,000 |
-| 30% | £0 | £22,000–33,000 | £0 |
-| 50% | £0 | £0 | £0 |
+| No sharing | £25–33bn | £0–12bn | £11–36bn |
+| 10% of each generation | £31–37bn | £0–12bn | £15–43bn |
+| 20% | £40bn | £6–18bn | £30–46bn |
+| 30% | £40bn | £21–30bn | £46bn |
+| 50% or more (worst case) | £40bn | £46bn | £46bn |
 
-Absorbing everything would take a circle of about 11–21% of each generation today and 40–57% at the peak. A launch-period buffer of unused allowances among older adults can delay any overflow by years. On this behaviour a fixed amount cannot be promised at launch or in the long run.
+Today's prices. Launch uses 800,000 recipients. Later columns use 735,000 recipients and an endowment wage-indexed to about £62,000 in today's prices (1% real wage growth, illustrative); national income grows with wages, so the share of national income is roughly unchanged. Ranges span the two concentration assumptions in [`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md) §2 and, for the long run, transfers at 50–75% of the peak.
+
+**The worst case in context.** £40bn a year is about 3% of public sector receipts (£1,316bn in 2025–26) and about 1.3% of national income [15]. It is roughly what 5p on the basic rate of income tax raises (1p is worth about £7.9bn in 2026–27 [16]), or about £1,400 a year per household (derived from [15]). The repository does not choose which tax pays; these are sizes, not proposals. Each comparator rests on one official source and has not been cross-checked against a second.
 
 **Two things the annual crossover hides.** First, reaching annual balance is not the same as repaying the bridge. On the central case mature receipts are "roughly at par" with cost (§3), which leaves little or nothing to retire a peak borrowing of £75–125bn (§4); only the optimistic case repays it. Second, the crossover is reached at the top of a one-off demographic and pre-scheme wealth peak. §7 sets out what follows it and costs three alternative rules for setting the amount.
 
@@ -124,7 +127,7 @@ The stock view of the same arithmetic — the fund architecture, borrowing logic
 | **Assets** | Legislated receivable stream | PV of §3 receipts path | The fund's core collateral: hypothecated by statute, demographic (not cyclical) fundamentals |
 | | Phase 2 accumulated reserve | £40–60bn at Phase 3 launch | Rising-schedule revenue banked for ~5 years before full endowment outlays begin |
 | | State preferred-equity stakes (in-kind) | Grows with business/farm deferrals | Non-voting stakes taken in lieu of cash ([mechanism.md](mechanism.md) §4, [carveouts.md](carveouts.md) §5); held to maturity, plus deferral interest at gilts + 1% |
-| **Liabilities** | Bridge borrowing | Peak ~£75–125bn cumulative (central; higher on the pessimistic path) | Secured on the receivable stream; serviced by future dynastic heirs, not future workers |
+| **Liabilities** | Bridge borrowing | Peak ~£75–125bn cumulative (central; higher on the pessimistic path) | Superseded by the §7.3 decision: the gap is met by an annual Treasury contribution, not fund borrowing. Figures kept as the size of the cumulative gap |
 | | Annual endowment obligation | £43–45bn/yr full-rate (wage-indexed) | Or ~£31bn/yr at the £35k-start escalator variant |
 | | Commencement taper (one-off) | ~£70–90bn spread over ~4 cohorts | [endowment-delivery.md](endowment-delivery.md) §6 |
 
@@ -200,9 +203,19 @@ A stylised receipts path is used to compare them: flat at the launch level for f
 
 Both rule-based options have working precedents. Alaska's Permanent Fund paid dividends for decades by statutory formula (half of 21% of the fund's net income over the preceding five years), and since 2018 draws a set percentage of the fund's five-year average market value [14]. Norway limits spending to the fund's expected real return, estimated at 3% [13].
 
-**Under circle-sharing.** The same three rules, if private sharing reaches the top 20% of each generation ([`../16-second-order/mass-dispersal.md`](../16-second-order/mass-dispersal.md) §4): (i) a fixed £50,000 is unfunded at launch and in the long run and roughly covered only at the peak (£38,000–54,000), so it is permanently co-funded outside that window; (ii) the dividend rule pays nothing at launch, £38,000–54,000 at the peak, and £0–22,000 afterwards, and cannot become insolvent; (iii) a level amount would be funded entirely from the peak years and has not been simulated on this behaviour; it cannot exceed the dividend rule's average, and it falls back to the long-run figure once the peak reserve is spent. If sharing stops at the top 10%, the figures are close to the central columns above. The threshold level changes all of this: see [thresholds.md](thresholds.md) §6.
+**Decision (December 2026).** The author has chosen a version of (i): **£500,000 and £50,000 are both kept, and the £50,000 is funded from general taxation.** The fund does not borrow against receipts that may never arrive. Receipts from the cap are paid in and reduce the Treasury's contribution, which is somewhere between nothing at the mid-2040s peak and the full cost (about £40bn a year, 1.3% of national income) if the wealthy share widely. The table in "The fund in five numbers" gives the range.
 
-**What this means for the headline.** On the repository's own central numbers, £50,000 is the amount the tax can pay at the top of a one-generation peak. It is not shown to be payable at launch without borrowing, and it is not shown to be payable after the peak. The headline amount is left unchanged across the repository pending the author's choice between these rules; this section is the basis for that choice.
+What this buys: the amount is the same for every year-group, is known in advance, and does not depend on how the wealthy behave. What it costs: the scheme can no longer be described as paid for by large inheritances. In the worst case it is a tax-funded grant with a cap on inherited wealth attached, and it has to win its place in the budget against other uses of £40bn.
+
+**Considered and rejected.**
+
+| Option | What it would have done | Why not |
+|---|---|---|
+| Dividend rule (ii) | Pay whatever the cap raised | Pays nothing at launch if sharing reaches the top fifth; people born in different years get very different amounts |
+| Level amount (iii) | One amount funded from the peak | Has to be set before the long-run base is known; not simulated under private sharing |
+| Lower threshold | Force overflow by leaving less room to share | A guaranteed £50,000 needs a threshold near £100,000 today ([thresholds.md](thresholds.md) §6), which reaches most heirs |
+| Two-tier allowance (£500,000 from family, less from others) | Limit sharing outside the family | The limit is per recipient, so a giver only needs more recipients; it also invites disputes over who counts as family |
+| Tax on the giver | Close the sharing route directly | Breaks "no tax on giving", the answer to "why should I be taxed twice" |
 
 ## Sources
 
@@ -220,3 +233,5 @@ Both rule-based options have working precedents. Alaska's Permanent Fund paid di
 12. [Forbes — The Forbes 400 list of wealthiest Americans: facts and figures (2025)](https://www.forbes.com.au/news/billionaires/inside-forbes-ranking-of-the-richest-us-billionaires/) — 71% self-made on Forbes's scoring, up from 67%; see also [Wikipedia, "Forbes 400"](https://en.wikipedia.org/wiki/Forbes_400) for the scoring method and the Institute for Policy Studies' criticism of it.
 13. [Norwegian Ministry of Finance — The Norwegian Fiscal Policy Framework](https://www.regjeringen.no/en/topics/the-economy/norwegian-economy/the-norwegian-fiscal-policy-framework/id418083/) — fund spending to follow the expected real return, estimated at 3% (4% before the 2018 budget); confirmed in the [IMF's 2025 Article IV report on Norway](https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1norea2025002-source-pdf.ashx).
 14. [Alaska Permanent Fund Corporation — Fund structure](https://apfc.org/fund-structure/) — percent-of-market-value draw on the average of the first five of the preceding six fiscal years (AS 37.13.140(b), enacted 2018); statutory dividend formula described in [Anchorage Daily News, "Myths, misconceptions and the history of the Alaska PFD formula in state law" (23 October 2019)](https://adn.com/opinions/2019/10/23/myths-misconceptions-and-the-history-of-the-alaska-pfd-formula-in-state-law).
+15. [Office for Budget Responsibility — A brief guide to the public finances](https://obr.uk/forecasts-in-depth/brief-guides-and-explainers/public-finances) — public sector receipts of £1,316bn in 2025–26, 41.4% of national income, about £45,000 per household. Forecast edition not confirmed; see the [October 2026 *Economic and fiscal outlook*](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/) for current figures.
+16. [HM Revenue & Customs — Direct effects of illustrative tax changes bulletin (January 2025)](https://www.gov.uk/government/statistics/direct-effects-of-illustrative-tax-changes/direct-effects-of-illustrative-tax-changes-bulletin-january-2025) — a 1p change in the basic rate of income tax: about £7.9bn in 2026–27. Predates the 2025 and 2026 Budgets; the [current edition](https://www.gov.uk/government/statistics/direct-effects-of-illustrative-tax-changes) was not checked.

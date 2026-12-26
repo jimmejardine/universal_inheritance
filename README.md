@@ -10,9 +10,9 @@
 
 - **You keep** everything you earn, own or spend while you are alive, and each of your children can receive £500,000 from you untouched. Roughly 90% of heirs would lose nothing.
 - **Everyone gets** £50,000 at 25, whatever their parents have.
-- **Who pays:** only the windfall above £500,000 per recipient, the part that would otherwise found a dynasty. There is no tax on giving: spread a fortune widely enough and none of it is taxed.
+- **Who pays:** the windfall above £500,000 per recipient, the part that would otherwise found a dynasty, goes first; ordinary taxation covers the rest. There is no tax on giving: spread a fortune widely enough and none of it is taxed.
 
-On central estimates the tax covers about £12,000–21,000 per person at launch and the full £50,000 around the mid-2040s peak; whether it stays covered after that first generation is not yet established, and it receives less, possibly nothing at launch, if the wealthy share their excess privately among the top fifth of each generation ([the arithmetic](02-proposal/arithmetic.md)). Figures are the UK calibration; the US ($750,000 / $60,000) and Dutch (€700,000 / €50,000) versions are in [thresholds](02-proposal/thresholds.md).
+The £50,000 is guaranteed and paid from general taxation: about £40bn a year, roughly 1.3% of national income. Whatever the cap raises comes off that bill: on central estimates about a third of it at launch and nearly all of it around the mid-2040s peak, but possibly nothing if the wealthy share their excess widely among themselves ([the arithmetic](02-proposal/arithmetic.md)). Figures are the UK calibration; the US ($750,000 / $60,000) and Dutch (€700,000 / €50,000) versions are in [thresholds](02-proposal/thresholds.md).
 
 **Read next:** the [2-minute pitch](14-communications/pitches.md#2-the-2-minute-elevator-pitch) · the [executive summary](00-executive-summary.md) · the [case against](04-case-against/)
 

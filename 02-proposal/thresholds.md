@@ -111,6 +111,23 @@ Because the tax falls on receiving and never on giving, the wealthy can lawfully
 
 A lower threshold makes the fund's income more certain; a higher one makes it easier for a narrow circle to keep everything out of the fund. This is a second axis on which to weigh the variants above, alongside the reach into ordinary family homes.
 
+### The threshold that would guarantee the endowment
+
+If private sharing reached everyone, the most the country could keep is one threshold per person, so the fund would receive the average inheritance per person minus the threshold. The highest threshold that guarantees a given endowment is therefore:
+
+**threshold = average inheritance per person − endowment ÷ share of the overflow that reaches the fund**
+
+| Endowment | Today (average £117,000–149,000) | Mid-2040s peak (average about £313,000) | Long run (average about £156,000–235,000) |
+|---|---|---|---|
+| £25,000 | £92,000–124,000 | £288,000 | £131,000–210,000 |
+| £50,000 | £67,000–99,000 | £263,000 | £106,000–185,000 |
+| £75,000 | £42,000–74,000 | £238,000 | £81,000–160,000 |
+| £100,000 | £17,000–49,000 | £213,000 | £56,000–135,000 |
+
+(All of the overflow assumed to reach the fund. If only 60% does, the £50,000 row becomes £34,000–65,000 today and £230,000 at the peak.)
+
+Threshold plus endowment equals the average, so the guarantee is the same thing as equal division. With the median projected inheritance around £136,000 [5], a threshold of £67,000–99,000 would reach most heirs. The author has therefore kept £500,000 and funded the endowment from general taxation instead ([arithmetic.md](arithmetic.md) §7.3).
+
 ## 7. Distributional framing
 
 The per-recipient design has a deliberate incentive. Under a £500k threshold:

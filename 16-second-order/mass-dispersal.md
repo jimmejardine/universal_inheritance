@@ -8,7 +8,7 @@
 - **The fund receives the overflow, so its income depends on how far the money travels.** If sharing stays within the top 10% of each generation, the fund still receives most of what the standard arithmetic expects. If it reaches the top 20%, receipts at launch fall to nothing; at the peak they fall to nothing if it reaches the top half.
 - **A launch-period buffer delays overflow.** At commencement every living adult has an unused allowance. Older members of a circle can absorb roughly 6–18 years of a top-5% circle's excess, or 12–55 years of a top-10% circle's, before it has to spill.
 - **The threshold level is the lever.** It is the one design choice that keeps "no tax on giving" intact and still sets how wide the absorbing circle must be. At £250,000 the circle would have to be 42–45% of each generation today and the whole population at the peak; at £1m, 4–7% today.
-- **A fixed endowment cannot be promised on this behaviour.** Only an amount set from actual receipts is safe ([`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7.3).
+- **A fixed endowment cannot be funded from the cap on this behaviour.** The author has therefore kept £500,000 and £50,000 and funded the endowment from general taxation; private sharing raises the taxpayer's bill, to about £40bn a year in the worst case ([`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7.3).
 - **Round-tripping fails.** Money passed back to the giver's heirs lands on the heirs' ledgers ([`../02-proposal/avoidance.md`](../02-proposal/avoidance.md) §1).
 - **Every number here is modelled, not measured.** No dataset records how widely people would share under a per-recipient lifetime limit.
 
@@ -72,7 +72,7 @@ Three readings. On today's flows the fund is fragile: sharing that reaches the t
 
 ## 5. The lever that keeps the promise: the threshold
 
-Tiered thresholds for non-relatives would protect the fund but would break "no tax on giving", and are ruled out. The level of the single threshold does the same job without breaking it.
+A lower allowance for gifts from outside the family (for example £500,000 from family, £200,000 from anyone else) was considered and rejected: the limit is per recipient, so a giver simply needs more recipients, and it invites disputes over who counts as family. The level of the single threshold does the same job without breaking it.
 
 | Threshold | Circle needed to absorb everything, today | At the mid-2040s peak | Per 25-year-old at the peak if sharing reaches the top 20% |
 |---|---|---|---|
@@ -112,7 +112,7 @@ What no rule can catch is an unenforceable understanding: a recipient who is tru
 
 ## 9. Verdict
 
-Sharing within a circle is lawful, partly intended, and consistent with the promise that nothing is taxed twice. It caps the top of the distribution whether or not any tax is collected. What it puts at risk is the other half of the proposal: on today's flows and in the long run, sharing that reaches the top fifth of each generation leaves the universal endowment unfunded. The proposal therefore needs either a threshold low enough that the circle cannot hold the excess, or an endowment that is openly whatever the overflow pays for, or both. That choice is the author's and is set out in [`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7.3.
+Sharing within a circle is lawful, partly intended, and consistent with the promise that nothing is taxed twice. It caps the top of the distribution whether or not any tax is collected. What it removes is the cap's revenue: on today's flows and in the long run, sharing that reaches the top fifth of each generation leaves the cap raising nothing. A lower threshold or an endowment sized to the overflow would each have answered that; the author has instead kept £500,000 and £50,000 and funded the endowment from general taxation, so private sharing costs the taxpayer, not the 25-year-old. The cost, up to about £40bn a year, is set out in [`../02-proposal/arithmetic.md`](../02-proposal/arithmetic.md) §7.3.
 
 ## Sources
 

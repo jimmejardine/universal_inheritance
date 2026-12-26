@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1380" width="1200" height="1380" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title id="t">Universal Inheritance in one picture</title>
-  <desc id="d">Everything one person receives in gifts and inheritance over a lifetime is added up. The first £500,000 is theirs tax-free. Everything above £500,000 is taxed at 100% and goes into a National Endowment Fund, which pays £50,000 to every citizen at 25. Example: today Amy inherits £2 million and Ben inherits nothing; with universal inheritance Amy has £550,000 and Ben has £50,000.</desc>
+  <desc id="d">Everything one person receives in gifts and inheritance over a lifetime is added up. The first £500,000 is theirs tax-free. Everything above £500,000 is taxed at 100% and goes into a National Endowment Fund, topped up from general taxation, which pays £50,000 to every citizen at 25. Example: today Amy inherits £2 million and Ben inherits nothing; with universal inheritance Amy has £550,000 and Ben has £50,000.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
@@ -34,6 +34,8 @@
   <rect x="561" y="458" width="340" height="64" rx="10" fill="#f4f6f8" stroke="#c2c2c2"/>
   <text x="731" y="497" font-size="20" font-weight="700" fill="#191919" text-anchor="middle">National Endowment Fund</text>
 
+  <line x1="1006" y1="490" x2="912" y2="490" stroke="#666666" stroke-width="2" marker-end="url(#arrow)"/>
+  <text font-size="14" fill="#666666"><tspan x="1014" y="486">topped up from</tspan><tspan x="1014" y="504">general taxation</tspan></text>
   <line x1="731" y1="526" x2="731" y2="569" stroke="#666666" stroke-width="2" marker-end="url(#arrow)"/>
 
   <g>
@@ -120,7 +122,7 @@
   <!-- Footnote -->
   <text font-size="14" fill="#666666">
     <tspan x="80" y="1302">UK figures; each country sets its own from local house prices and earnings. Amy and Ben are an illustration.</tspan>
-    <tspan x="80" y="1323">Funding (central estimate): receipts cover about £12,000–21,000 per person at launch and the full £50,000 around the</tspan>
-    <tspan x="80" y="1344">mid-2040s, less if fortunes are widely shared out privately; long run not established. Sources: IFS, HMRC, ONS. See 02-proposal/.</tspan>
+    <tspan x="80" y="1323">Funding: the £50,000 is guaranteed from general taxation (about £40bn a year). Receipts above the threshold reduce that</tspan>
+    <tspan x="80" y="1344">cost: about a third at launch on central estimates, less if fortunes are shared out privately. Sources: IFS, HMRC, ONS, OBR.</tspan>
   </text>
 </svg>
